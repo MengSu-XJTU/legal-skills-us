@@ -1,14 +1,14 @@
 # 美国法 Skill 调研清单
 
-> 面向美国法及普通法系实务的 AI Skill / Agent Skills 公开项目清单。共收录 **53** 个项目，均来自 GitHub 检索及其他公开渠道，且必须提供 GitHub 仓库地址；信息依据各项目仓库公开信息整理，登记日期 2026-12-02 至 2026-12-13。
+> 面向美国法及普通法系实务的 AI Skill / Agent Skills 公开项目清单。共收录 **61** 个项目，均来自 GitHub 检索及其他公开渠道，且必须提供 GitHub 仓库地址；信息依据各项目仓库公开信息整理，登记日期 2026-12-02 至 2026-12-14。
 >
 > 本清单仅作调研索引，不构成法律意见；各项目输出均需由执业人员复核。
 
 ## 概览
 
-- 收录项目：**53** 个
-- 来源分布：github检索 53 个
-- 领域分布：其他 15 个、法律检索 12 个、合规 9 个、诉讼仲裁 7 个、非诉业务 6 个、知识产权 3 个、司法裁判 1 个
+- 收录项目：**61** 个
+- 来源分布：github检索 61 个
+- 领域分布：其他 17 个、法律检索 13 个、合规 9 个、诉讼仲裁 9 个、非诉业务 6 个、知识产权 3 个、司法裁判 2 个、民商事 1 个、劳动法 1 个
 
 ## 快速索引
 
@@ -67,6 +67,14 @@
 | 51 | [OpenClaw Legal Skills（法律分析 Skill 集）](https://github.com/duraninci/openclaw-legal-skills) | 其他 | 其他 | github检索 | 1 | 2026-03-04 | MIT |
 | 52 | [Harvey（AI 律所 Skill）](https://github.com/ma-serra/harvey) | 其他 | 其他 | github检索 | 2 | 2026-03-29 | MIT |
 | 53 | [AI Legal Team（中型律所法律 Skill 集）](https://github.com/hartmut-ux/ai-legal-team-en) | 非诉业务 | 其他 | github检索 | 1 | 2026-07-01 | — |
+| 54 | [Wisconsin Legal AI Skills（威斯康星州法院文书 AI Skills）](https://github.com/williamhorschak-dev/wisconsin-legal-ai-skills) | 诉讼仲裁 | 美国州法 | github检索 | 3 | 2026-12-13 | MIT |
+| 55 | [Federal Court AI Skills（联邦法院表格查询与起诉指引 Skills）](https://github.com/williamhorschak-dev/federal-court-ai-skills) | 诉讼仲裁 | 美国联邦法 | github检索 | 0 | 2026-12-07 | MIT |
+| 56 | [Custody Law（美国 50 州儿童监护法 Skill + MCP 连接器）](https://github.com/coparley/custody-law) | 民商事 | 美国州法 | github检索 | 0 | 2026-12-03 | MIT |
+| 57 | [Immigration Firm Skills（美国移民律所运营 Skills）](https://github.com/alex12714/immigration-firm-skills) | 其他 | 美国联邦法 | github检索 | 0 | 2026-09-21 | MIT |
+| 58 | [Visa Docs Checklist（美国签证与绿卡材料清单及期限计算 Skill）](https://github.com/sumit-sakarkar/visa-docs-checklist) | 其他 | 美国联邦法 | github检索 | 0 | 2026-12-13 | MIT |
+| 59 | [GLO Law Plugin（美国法律检索 MCP 连接器 + Skill）](https://github.com/trzz333/glo-law-plugin) | 法律检索 | 美国联邦及州法 | github检索 | 0 | 2026-11-10 | MIT |
+| 60 | [Posner Method（波斯纳式法律分析 Skill）](https://github.com/theharlans/posner-method) | 司法裁判 | 美国联邦法 | github检索 | 0 | 2026-11-17 | — |
+| 61 | [US Federal Lifecycle Skills（美国联邦劳动法员工全周期 Skills）](https://github.com/WenLc/us-federal-lifecycle-skills) | 劳动法 | 美国联邦法 | github检索 | 0 | 2026-08-03 | — |
 
 ## 项目详情
 
@@ -1445,6 +1453,214 @@ GitHub API：；<https://api.github.com/repos/ma-serra/harvey>；项目 README�
 <summary>信息来源</summary>
 
 GitHub API：；<https://api.github.com/repos/hartmut-ux/ai-legal-team-en>；项目 README：；<https://github.com/hartmut-ux/ai-legal-team-en>
+
+</details>
+
+### 54. [Wisconsin Legal AI Skills（威斯康星州法院文书 AI Skills）](https://github.com/williamhorschak-dev/wisconsin-legal-ai-skills)
+
+- **开发主体**：William Horschak（个人开发者，非执业律师）
+- **产品 / 平台**：wisconsin-legal-ai-skills（3 个 Claude Code Skill）
+- **领域 / 法域**：诉讼仲裁 / 美国州法
+- **能力规模**：3 个 Skill；11 份 JSON 规格、14 个 Word 模板、cite_check.py 与 check_memo.py；Python 3.10+
+- **核心功能**：3 个 Skill：wisconsin-legal-writing（build_filing.py 由 11 份规格与 14 个 Word 模板生成可编辑文书）、cite-check（引文/pinpoint/命题核对表与证据日志）、wisconsin-legal-interpretation（按日期返回法条文本、版本、来源及威州解释方法备忘录）
+- **适用场景**：威斯康星州巡回法院文书起草与引注核验：面向自代理民事当事人与 paralegal；动议/答辩/证据开示回复的 Word 草稿、引注核查、按日期查询成文法条文与解释性备忘录
+- **知识 / 数据来源**：威斯康星州成文法与法院规则的带日期 source register（docs/legal-sources.json）；判例与引注由会话可访问来源提供
+- **外部依赖**：需 Python 3.10+，文书构建需 python-docx；项目自称不内置法律数据库或 citator，来源访问依赖所用助手与工具
+- **底层模型**：未明示（AI 助手 Skill，已在 Claude Code 做探索性测试）
+- **输入 → 输出**：文本 → 法律文书
+- **接入方式**：其他
+- **许可证**：MIT
+- **Star / 最近更新**：3 / 2026-12-13
+- **项目入口**：<https://github.com/williamhorschak-dev/wisconsin-legal-ai-skills>
+
+> **风险提示**：维护者明确为非执业律师、不提供法律意见或代理、未经律师审核；模型实测仅两次探索性运行且非对照试验；参考文件金额与规则可能过时（2025 Wis. Act 105 等）；仅限威斯康星州；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/williamhorschak-dev/wisconsin-legal-ai-skills>；项目 README：；<https://github.com/williamhorschak-dev/wisconsin-legal-ai-skills>
+
+</details>
+
+### 55. [Federal Court AI Skills（联邦法院表格查询与起诉指引 Skills）](https://github.com/williamhorschak-dev/federal-court-ai-skills)
+
+- **开发主体**：William Horschak（个人开发者，非执业律师）
+- **产品 / 平台**：federal-court-ai-skills（3 个 Skill 目录，公开预览）
+- **领域 / 法域**：诉讼仲裁 / 美国联邦法
+- **能力规模**：3 个 Skill；28 个全国表格页索引、两地区法院起诉材料清单；含来源登记与校验脚本
+- **核心功能**：3 个 Skill：federal-civil-filings-wi（冻结版威州联邦表格信息）、federal-civil-filings（未发布全国版，指向联邦法院国家表格页及 28 个表格页）、federal-complaint-wi（起诉材料地图、一段事实写作辅助、律师转介联系人）
+- **适用场景**：自代理当事人查询联邦法院表格页面、威斯康星两个联邦地区法院起诉材料清单与律师转介服务；面向无律师代理的诉讼当事人
+- **知识 / 数据来源**：联邦法院官方网站表格页、威斯康星两地区法院网站保存副本（2026-11-14 UTC）、律师转介服务公开页面
+- **外部依赖**：本地 Skill + Python 校验脚本；不联网实时核验网站，地区法院清单为 2026-11-14 保存快照
+- **底层模型**：未明示（AI 助手 Skill）
+- **输入 → 输出**：文本 → 检索结果
+- **接入方式**：其他
+- **许可证**：MIT
+- **Star / 最近更新**：0 / 2026-12-07
+- **项目入口**：<https://github.com/williamhorschak-dev/federal-court-ai-skills>
+
+> **风险提示**：公开预览，非执业律师维护、非法律意见、无律师审核；不做个性化案件评估，不格式化/起草/审核文书；地区法院清单为保存快照而非实时核验；三项通用法律解释未纳入预览；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/williamhorschak-dev/federal-court-ai-skills>；项目 README：；<https://github.com/williamhorschak-dev/federal-court-ai-skills>
+
+</details>
+
+### 56. [Custody Law（美国 50 州儿童监护法 Skill + MCP 连接器）](https://github.com/coparley/custody-law)
+
+- **开发主体**：Coparley（共同抚养 App 运营方）
+- **产品 / 平台**：custody-law（Claude 插件：MCP 连接器 + Skill；支持任意 MCP 客户端）
+- **领域 / 法域**：民商事 / 美国州法
+- **能力规模**：50 州 × 16 主题；35 州西语；1 个只读 MCP 连接器 + 1 个 Skill；页面实时读取、无本地副本
+- **核心功能**：Skill 限定仅依据 coparley.com 监护页面作答、逐句附来源链接与页面最后核对日期；MCP 连接器只读、免登录；35 州提供西班牙语；支持按州/主题/语言检索并横向比较多州规则
+- **适用场景**：美国各州儿童监护法律信息查询：监护裁决、育儿计划、探视日程、迁居、变更、抚养费、执行、紧急监护等 16 个主题；面向当事人与法律从业者
+- **知识 / 数据来源**：coparley.com/custody 监护页面（每条法律陈述附成文法来源链接与最后核对日期，经第二审阅人复核）
+- **外部依赖**：需联网访问 coparley.com；MCP 连接器 https://coparley.com/mcp（Streamable HTTP、免登录、只读，已登记于 MCP Registry）；无连接器时 Skill 需联网抓取页面 Markdown
+- **底层模型**：不适用（MCP 连接器 + 内容 Skill，由宿主模型驱动）
+- **输入 → 输出**：文本 → 检索结果
+- **接入方式**：API
+- **许可证**：MIT
+- **Star / 最近更新**：0 / 2026-12-03
+- **项目入口**：<https://github.com/coparley/custody-law>
+
+> **风险提示**：仅一般法律信息、非法律意见，依赖前须核对所引成文法与现行判例；内容由第三方 coparley.com 维护并受其条款约束；MCP 连接器需配置远程地址、依赖第三方服务可用性；连接器虽免登录仍需注意查询参数不涉密；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/coparley/custody-law>；项目 README：；<https://github.com/coparley/custody-law>
+
+</details>
+
+### 57. [Immigration Firm Skills（美国移民律所运营 Skills）](https://github.com/alex12714/immigration-firm-skills)
+
+- **开发主体**：Lanos Logic（移民律所系统团队）
+- **产品 / 平台**：immigration-firm-skills（9 个 Claude Agent Skills）
+- **领域 / 法域**：其他 / 美国联邦法
+- **能力规模**：9 个 Skill；设计依据 11,738 条 Avvo 评论（106 名移民律师、20 个美国都市）与 110 条负面评论人工编码
+- **核心功能**：9 个 Skill：immigration-consistency-checker（跨材料核对姓名/日期/A 号/签字/表格版本并出差异报告）、client-status-update-writer、evidence-request-chaser、client-team-intro-pack、firm-ai-policy-drafter（ABA Formal Opinion 512）、rfe-response-organizer、eb5-source-of-funds-mapper、immigration-policy-digest（USCIS/签证公告/联邦公报）、review-response-drafter（ABA Formal Opinion 496）
+- **适用场景**：美国移民律所日常运营：申报前一致性核对、客户状态更新、证据催办、RFE/NOID 整理、EB-5 资金来源映射、律所生成式 AI 政策起草；面向律师与 paralegal
+- **知识 / 数据来源**：USCIS、签证公告、联邦公报等一手来源；ABA Formal Opinion 512 与 496；律所自有案件材料
+- **外部依赖**：须在律所自有企业/商用 AI 账户使用并落实数据留存；无强制外部 API；提供合成测试数据（禁止真实客户文件）
+- **底层模型**：未明示（Claude Agent Skills）
+- **输入 → 输出**：文件 → 文本答复
+- **接入方式**：其他
+- **许可证**：MIT
+- **Star / 最近更新**：0 / 2026-09-21
+- **项目入口**：<https://github.com/alex12714/immigration-firm-skills>
+
+> **风险提示**：明确为起草与整理辅助、非法律意见、不构成委托关系；不做资格或策略判断、不预测结果；需律所自有账户并落实保密与留存；各州律师协会生成式 AI/保密/在线评价规则须自行核对；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/alex12714/immigration-firm-skills>；项目 README：；<https://github.com/alex12714/immigration-firm-skills>
+
+</details>
+
+### 58. [Visa Docs Checklist（美国签证与绿卡材料清单及期限计算 Skill）](https://github.com/sumit-sakarkar/visa-docs-checklist)
+
+- **开发主体**：Sumit Sakarkar（个人开发者）
+- **产品 / 平台**：visa-docs-checklist（Claude Code / Agent Skill）
+- **领域 / 法域**：其他 / 美国联邦法
+- **能力规模**：覆盖工作签证/学生/绿卡/入籍/旅行 5 类流程 + 5 篇指南；期限计算器含约 16 类规则、20 项测试；零第三方依赖
+- **核心功能**：识别所处流程与关键日期，脚本计算期限窗口（60 天宽限期、240 天延期规则、H-1B 六年上限与 recapture、cap-gap、I-751 90 天窗口、N-400 提前 90 天等）并标出逾期或 30 天内到期；生成勾选式材料清单与 .ics 日历；列出待问律师/DSO 问题及官方链接
+- **适用场景**：美国工作签证/学生签证/绿卡/入籍申请材料清单与时限计算：H-1B、OPT/STEM OPT、PERM/I-140/I-485、EB-2 NIW、I-751、N-400、旅行与签证盖章；面向申请人、雇主与学校 DSO
+- **知识 / 数据来源**：USCIS 等官方公开规则与页面（references/deadline-rules.md 逐条标注规则与来源）
+- **外部依赖**：无第三方 API；期限计算依赖 python3 脚本；只索取日期与身份类型，不收集 A 号/收据号/护照号/SSN
+- **底层模型**：未明示（Claude Code Skill）
+- **输入 → 输出**：文本 → 结构化字段
+- **接入方式**：其他
+- **许可证**：MIT
+- **Star / 最近更新**：0 / 2026-12-13
+- **项目入口**：<https://github.com/sumit-sakarkar/visa-docs-checklist>
+
+> **风险提示**：明确非法律意见，结果依赖个案事实，申报或旅行前须向移民律师/雇主律师/学校 DSO 核实；不将费用与处理时长作为事实引用，仅链接官方页面；红旗情形升级律师；拒绝协助虚假陈述；仅覆盖美国；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/sumit-sakarkar/visa-docs-checklist>；项目 README：；<https://github.com/sumit-sakarkar/visa-docs-checklist>
+
+</details>
+
+### 59. [GLO Law Plugin（美国法律检索 MCP 连接器 + Skill）](https://github.com/trzz333/glo-law-plugin)
+
+- **开发主体**：Eden Bound LLC（GLO Law）
+- **产品 / 平台**：glo-law-plugin（Claude 插件：MCP 连接器 + glo-law-research Skill；支持 Gemini CLI 与任意 MCP 客户端）
+- **领域 / 法域**：法律检索 / 美国联邦及州法
+- **能力规模**：近 1,100 万份法院意见 + 美国法典 + 州成文法/规章 + CFR + DOC 政策；1 个连接器 + 1 个研究 Skill
+- **核心功能**：连接器提供近 1,100 万份法院意见、美国法典、州法典条文、州规章、CFR 与 DOC 政策的只读检索，每条答复标注来源及覆盖边界；glo-law-research Skill 指导工具选择、链式调用并如实报告覆盖限制
+- **适用场景**：面向无律师代理者及其辅助人员的美国法律检索：判例意见、美国法典、州成文法与规章、联邦法规汇编（CFR）与惩教部门政策；面向 self-represented 人群
+- **知识 / 数据来源**：mcp.glolaw.org 承载的 GLO Law 法律数据库（Eden Bound LLC 运营）
+- **外部依赖**：需配置远程 MCP https://mcp.glolaw.org/mcp（Streamable HTTP）；只读调用免登录，完整使用需 Google 登录；查询内容发送至第三方服务器；不运行本地代码
+- **底层模型**：不适用（远程 MCP 检索服务 + 上下文 Skill）
+- **输入 → 输出**：文本 → 检索结果
+- **接入方式**：API
+- **许可证**：MIT
+- **Star / 最近更新**：0 / 2026-11-10
+- **项目入口**：<https://github.com/trzz333/glo-law-plugin>
+
+> **风险提示**：MCP 连接器需配置远程地址，检索查询（案名、关键词、引注及所附文本）发送至第三方 mcp.glolaw.org，须注意隐私与数据范围；判例仅覆盖各答复声明的快照日期，不判定案例是否仍为有效判例（good law）；空结果不等于不存在；非法律意见；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/trzz333/glo-law-plugin>；项目 README：；<https://github.com/trzz333/glo-law-plugin>
+
+</details>
+
+### 60. [Posner Method（波斯纳式法律分析 Skill）](https://github.com/theharlans/posner-method)
+
+- **开发主体**：Jim Harlan（个人开发者）
+- **产品 / 平台**：posner-method（Claude Code Skill / 插件 / Claude 桌面 Skill ZIP）
+- **领域 / 法域**：司法裁判 / 美国联邦法
+- **能力规模**：12 篇经核对的 Posner 意见（SEP 专利、版权、反垄断、合同、损害、临时救济、侵权）；10 步方法清单、经济学与 FRAND 摘要；9 个测试用例
+- **核心功能**：/posner 输出争点、经济学分析、可能裁判、最强形式主义异议及回应、来自精选意见库的引注；--long 生成完整备忘录；引用规则为仅引用库内意见，无匹配则明示而不臆造
+- **适用场景**：以已故美国联邦第七巡回上诉法院法官 Richard A. Posner 的风格分析法律问题：法律经济学优先、后果重于范畴、平实英语；面向法律分析与研究
+- **知识 / 数据来源**：Posner 公开领域司法意见（17 U.S.C. 105）+ 对其学术著作观点的独立转述（不引用原文）；ETSI/ITU/IEEE 专利政策
+- **外部依赖**：无外部 API；本地 Skill 文件与意见库；Claude 桌面端需开启代码执行与文件创建
+- **底层模型**：未明示（Claude Skill）
+- **输入 → 输出**：文本 → 文本答复
+- **接入方式**：其他
+- **许可证**：—
+- **Star / 最近更新**：0 / 2026-11-17
+- **项目入口**：<https://github.com/theharlans/posner-method>
+
+> **风险提示**：明确非法律意见、非 Posner 本人观点、未经其本人或家族认可；AI 输出可能有误，每条引注须核实；意见库为入门集、尚未覆盖成文法解释；GitHub API 许可证为 NOASSERTION（README 标注 MIT）故许可证留空；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/theharlans/posner-method>；项目 README：；<https://github.com/theharlans/posner-method>
+
+</details>
+
+### 61. [US Federal Lifecycle Skills（美国联邦劳动法员工全周期 Skills）](https://github.com/WenLc/us-federal-lifecycle-skills)
+
+- **开发主体**：WenLc（个人开发者）
+- **产品 / 平台**：us-federal-lifecycle-skills（15 个 Claude Code Skill）
+- **领域 / 法域**：劳动法 / 美国联邦法
+- **能力规模**：15 个 Skill；覆盖战略与规划、人才获取、员工体验、总体报酬、员工发展、员工关系 6 大类
+- **核心功能**：15 个方法论 Skill 按触发词自动激活，每个含核心思想/框架/应用/触发/执行/边界六段；覆盖 at-will、Title VII、ADA、ADEA、FMLA、COBRA、WARN、FLSA、ERISA、NLRA；输出可执行步骤与决策标准
+- **适用场景**：美国联邦就业与劳动法框架下的员工全生命周期管理：面向 HR、管理者、小企业主与 HR 科技开发者；覆盖招聘、绩效、薪酬、福利、解雇与裁员
+- **知识 / 数据来源**：美国联邦就业法成文法与门槛（FLSA 豁免薪资、WARN 人数、OWBPA 考虑期等，需核验现行值）
+- **外部依赖**：无额外配置；本地 Skill 文件（复制至 .claude/skills/ 或项目级目录）
+- **底层模型**：未明示（Claude Code / Cursor）
+- **输入 → 输出**：文本 → 文本答复
+- **接入方式**：其他
+- **许可证**：—
+- **Star / 最近更新**：0 / 2026-08-03
+- **项目入口**：<https://github.com/WenLc/us-federal-lifecycle-skills>
+
+> **风险提示**：成文法条文与门槛随时间及监管修订变化，使用前须核验现行法；各州法差异显著，高风险决策须咨询律师；GitHub API 许可证为 null 故许可证留空；最近推送 2026-08-03；未实际试用
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/WenLc/us-federal-lifecycle-skills>；项目 README：；<https://github.com/WenLc/us-federal-lifecycle-skills>
 
 </details>
 
