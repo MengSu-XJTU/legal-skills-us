@@ -1,14 +1,14 @@
 # 美国法 Skill 调研清单
 
-> 面向美国法及普通法系实务的 AI Skill / Agent Skills 公开项目清单。共收录 **177** 个项目，均来自 GitHub 检索及其他公开渠道，且必须提供 GitHub 仓库地址；信息依据各项目仓库公开信息整理，登记日期 2026-12-02 至 2026-12-30。本清单默认按 **GitHub Star 数降序**排列，序号已按此顺序重新连续编号；各条目详情中标注了登记表中的原始序号（登记序号）。
+> 面向美国法及普通法系实务的 AI Skill / Agent Skills 公开项目清单。共收录 **182** 个项目，均来自 GitHub 检索及其他公开渠道，且必须提供 GitHub 仓库地址；信息依据各项目仓库公开信息整理，登记日期 2026-12-02 至 2026-12-31。本清单默认按 **GitHub Star 数降序**排列，序号已按此顺序重新连续编号；各条目详情中标注了登记表中的原始序号（登记序号）。
 >
 > 本清单仅作调研索引，不构成法律意见；各项目输出均需由执业人员复核。
 
 ## 概览
 
-- 收录项目：**177** 个
-- 来源分布：github检索 177 个
-- 领域分布：合规 52 个、法律检索 45 个、其他 26 个、诉讼仲裁 16 个、非诉业务 12 个、知识产权 12 个、民商事 7 个、涉外法律 2 个、司法裁判 2 个、劳动法 1 个、行政 1 个、刑事 1 个
+- 收录项目：**182** 个
+- 来源分布：github检索 182 个
+- 领域分布：合规 55 个、法律检索 45 个、其他 26 个、诉讼仲裁 16 个、非诉业务 12 个、知识产权 12 个、民商事 9 个、涉外法律 2 个、司法裁判 2 个、劳动法 1 个、行政 1 个、刑事 1 个
 
 ## 快速索引
 
@@ -29,168 +29,173 @@
 | 13 | [Legal Skills (Open)（开源法律 Skill 库）](https://github.com/ThomasMoreAI/legal-skills-open) | 其他 | 其他 | github检索 | 158 | 2026-10-12 | Apache-2.0 |
 | 14 | [CRE Agent Skills（商业地产 AI Agent Skills）](https://github.com/ahacker-1/cre-agent-skills) | 非诉业务 | 美国联邦及州法 | github检索 | 149 | 2026-09-02 | Apache-2.0 |
 | 15 | [CourtListener MCP Server（美国判例检索与核验 MCP 服务器）](https://github.com/blakeox/courtlistener-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 88 | 2026-11-19 | MIT |
-| 16 | [Master Claude for Legal（法律团队 Skill 包）](https://github.com/sboghossian/master-claude-for-legal) | 其他 | 美国联邦及州法 | github检索 | 83 | 2026-05-18 | — |
-| 17 | [OpenAgreements（美国实务指南与协议模板库）](https://github.com/open-agreements/open-agreements) | 非诉业务 | 美国联邦及州法 | github检索 | 69 | 2026-12-13 | Apache-2.0 |
-| 18 | [LegalMCP（美国法律检索 MCP 服务）](https://github.com/Mahender22/legal-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 69 | 2026-06-19 | MIT |
-| 19 | [LQ Skills（律师社区法律 Skill 集）](https://github.com/LegalQuants/lq-skills) | 其他 | 美国联邦及州法 | github检索 | 69 | 2026-06-28 | Apache-2.0 |
-| 20 | [DingDuff（美国法律研究连接器）](https://github.com/DingDuff/dingduff-public) | 法律检索 | 美国联邦及州法 | github检索 | 66 | 2026-12-02 | — |
-| 21 | [LPM Skills（法律项目管理 Skill 插件）](https://github.com/legalopsconsulting/lpm-skills) | 其他 | 其他 | github检索 | 61 | 2026-07-05 | Apache-2.0 |
-| 22 | [Skala Legal Skills（初创公司法律 Skill 集）](https://github.com/skala-io/skala-legal-skills) | 非诉业务 | 美国联邦及州法 | github检索 | 53 | 2026-02-10 | Apache-2.0 |
-| 23 | [Legal Ed Agent Skills Hub（哈佛法律教育 Skill  Hub）](https://github.com/harvard-lil/lawskills-hub) | 其他 | 其他 | github检索 | 52 | 2026-10-16 | — |
-| 24 | [Legal Research Skills（法律研究与引注核验）](https://github.com/danepps/legal-research-skills) | 法律检索 | 美国联邦及州法 | github检索 | 50 | 2026-12-13 | MIT |
-| 25 | [Fontes（美国联邦与各州及全球法源实时检索 MCP 服务器）](https://github.com/ykarapazar/fontes) | 法律检索 | 美国联邦及州法 | github检索 | 44 | 2026-12-25 | Apache-2.0 |
-| 26 | [memoforge（法律研究备忘录生成）](https://github.com/gregmos/memoforge) | 法律检索 | 美国联邦及州法 | github检索 | 43 | 2026-09-29 | MIT |
-| 27 | [HeyCounsel Skills Registry（律师社区 Skill 库）](https://github.com/bstevescherer/heycounsel-community) | 其他 | 美国联邦及州法 | github检索 | 43 | 2026-07-30 | MIT |
-| 28 | [Harvey-labs Skills（Parthenon 法律 Agent 任务级 Skills）](https://github.com/TapnTell-AI/awesome-legal-aiagent-skills) | 其他 | 美国联邦及州法 | github检索 | 43 | 2026-06-10 | — |
-| 29 | [Federal Contracting MCPs（美国联邦政府采购与采购法规 MCP 工具集）](https://github.com/1102tools-dev/federal-contracting-mcps) | 合规 | 美国联邦法 | github检索 | 43 | 2026-12-28 | MIT |
-| 30 | [us-legal-mcp（美国法律资料 MCP 连接器）](https://github.com/JamesANZ/us-legal-mcp) | 法律检索 | 美国联邦法 | github检索 | 39 | 2026-12-10 | MIT |
-| 31 | [Deslop（平实英语法律写作 Skill）](https://github.com/fayerman-source/deslop) | 其他 | 跨法域（普通法系） | github检索 | 30 | 2026-10-23 | MIT |
-| 32 | [PermitAI NEPA MCP Toolkit（美国联邦环境审查与许可研究 MCP 工具集）](https://github.com/pnnl/nepa-mcp) | 合规 | 美国联邦法 | github检索 | 24 | 2026-12-22 | BSD-3-Clause |
-| 33 | [Patent Skills（美国专利实务 22 项 Agent Skills）](https://github.com/Obviously-Not/patent-skills) | 知识产权 | 美国联邦法 | github检索 | 21 | 2026-12-19 | MIT-0 |
-| 34 | [fwskillsshare（含 HIPAA/CMMC 合规映射的网络安全 Agent Skills）](https://github.com/mechubsec/fwskillsshare) | 合规 | 美国联邦法 | github检索 | 13 | 2026-12-26 | MIT |
-| 35 | [SEC EDGAR MCP Server（美国证券交易委员会披露文件检索 MCP 服务器）](https://github.com/cyanheads/secedgar-mcp-server) | 法律检索 | 美国联邦法 | github检索 | 13 | 2026-12-28 | Apache-2.0 |
-| 36 | [Vaquill AI US Law MCP（美国法 MCP 服务）](https://github.com/Vaquill-AI/vaquill-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 12 | 2026-12-11 | MIT |
-| 37 | [Themis Skills（民事诉状起草 Skill 栈）](https://github.com/Themis-Legal-Framework/themis-skills) | 诉讼仲裁 | 美国联邦及州法 | github检索 | 10 | 2025-12-28 | MIT |
-| 38 | [GLAW（开源虚拟律所 Agent Skills）](https://github.com/rikitrader/glaw) | 其他 | 美国联邦及州法 | github检索 | 9 | 2026-10-29 | — |
-| 39 | [oh-my-hermes-for-legal-researcher（美国法律检索 Skill）](https://github.com/charliehotel/oh-my-hermes-for-legal-researcher) | 法律检索 | 美国联邦及州法 | github检索 | 8 | 2026-05-16 | Apache-2.0 |
-| 40 | [HIPAA Guardian（HIPAA 合规扫描 Skill）](https://github.com/1Mangesh1/hipaa-guardian) | 合规 | 美国联邦法 | github检索 | 8 | 2026-06-23 | MIT |
-| 41 | [CourtListener MCP（美国判例检索与引注核验 MCP 服务器）](https://github.com/DefendTheDisabled/courtlistener-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 7 | 2026-03-07 | MIT |
-| 42 | [Security Skills（HIPAA/FDCPA/TCPA 合规安全审计 Skills）](https://github.com/rico2035/security-skills) | 合规 | 美国联邦法 | github检索 | 7 | 2026-09-01 | MIT |
-| 43 | [The Missing Link（网页案件识别与 CourtListener 跳转浏览器插件）](https://github.com/rlfordon/the-missing-link) | 法律检索 | 美国联邦及州法 | github检索 | 6 | 2026-06-29 | MIT |
-| 44 | [Visa & Immigration Application Support（多法域签证移民申请分析 Skill）](https://github.com/dungnotnull/visa-immigration-application-support-agent-skill) | 涉外法律 | 跨法域（普通法系） | github检索 | 6 | 2026-07-06 | — |
-| 45 | [Open Legal Compliance MCP（美国联邦/州法与多法域合规检索 MCP 服务器）](https://github.com/TCoder920/open-legal-compliance-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 6 | 2025-12-08 | MIT |
-| 46 | [Grimoire（金融/法律/咨询 Skill 库）](https://github.com/Xeebs/grimoire) | 其他 | 美国联邦及州法 | github检索 | 6 | 2026-12-25 | — |
-| 47 | [CourtListener Citations MCP（美国判例引注核验 MCP 服务器）](https://github.com/john-walkoe/courtlistener_citations_mcp) | 法律检索 | 美国联邦及州法 | github检索 | 5 | 2026-04-13 | MIT |
-| 48 | [CourtListener MCP Server（美国判例与 eCFR 联邦法规 MCP 服务器，Vaquill）](https://github.com/Vaquill-AI/courtlistener-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 5 | 2026-09-06 | MIT |
-| 49 | [Chronology（普通法系诉讼时间线构建与引注核验）](https://github.com/kevanwee/chronology) | 诉讼仲裁 | 跨法域（普通法系） | github检索 | 5 | 2026-12-24 | MIT |
-| 50 | [Legal Scholarship Skills（法律学术写作 Skills）](https://github.com/kennethkhoocy/legal-scholarship-skills) | 其他 | 跨法域（普通法系） | github检索 | 4 | 2026-09-04 | MIT |
-| 51 | [Bluebook Cite（Bluebook 21 版引注修复与核验）](https://github.com/delschlangen/bluebook-cite) | 法律检索 | 美国联邦及州法 | github检索 | 4 | 2026-11-28 | MIT |
-| 52 | [Compliance Agent Skills（美国合规审计 Agent Skills）](https://github.com/vaquarkhan/compliance-agent-skills) | 合规 | 美国联邦及州法 | github检索 | 4 | 2026-08-24 | MIT |
-| 53 | [Personal Insurance Contract Review Advisor（美国个人保险合同审查 Skill）](https://github.com/dungnotnull/insurance-contract-review-advisor-agent-skill) | 民商事 | 其他 | github检索 | 4 | 2026-08-13 | MIT |
-| 54 | [CourtListener MCP Server（美国判例与联邦法院记录 MCP 服务器，cyanheads）](https://github.com/cyanheads/courtlistener-mcp-server) | 法律检索 | 美国联邦及州法 | github检索 | 4 | 2026-11-21 | Apache-2.0 |
-| 55 | [Estate Planning Legal MCPs（美国遗产规划律所业务系统 MCP 连接器）](https://github.com/redwoodmeridian/ep-legal-mcps) | 非诉业务 | 美国州法 | github检索 | 4 | 2026-07-24 | MIT |
-| 56 | [Arthur Legal MCP（美国联邦法律检索）](https://github.com/beerbottle90/arthurlegal-mcp) | 法律检索 | 美国联邦法 | github检索 | 4 | 2026-12-23 | MIT |
-| 57 | [Wisconsin Legal AI Skills（威斯康星州法院文书 AI Skills）](https://github.com/williamhorschak-dev/wisconsin-legal-ai-skills) | 诉讼仲裁 | 美国州法 | github检索 | 3 | 2026-12-13 | MIT |
-| 58 | [Legal Research（跨法域引注核验法律研究 Skill）](https://github.com/Flosters/legal-research) | 法律检索 | 跨法域（普通法系） | github检索 | 3 | 2026-07-06 | MIT |
-| 59 | [Law Firm Skills by Sam Mollaei（美国律所运营 Agent Skills 套件）](https://github.com/sammollaei/law-firm-skills) | 非诉业务 | 其他 | github检索 | 3 | 2026-12-23 | MIT |
-| 60 | [Attorney-Workflow Agent Skills Library（律师维护的美国法工作流 Agent Skills 库）](https://github.com/amanuelmamo7/Skills) | 其他 | 美国联邦及州法 | github检索 | 3 | 2026-12-27 | — |
-| 61 | [Law Citation Checker（法律引注核验 Skill）](https://github.com/aaronbrynildson/law-citation-skill) | 法律检索 | 跨法域（普通法系） | github检索 | 2 | 2026-06-13 | MIT |
-| 62 | [Legal AI Toolkit（民事诉讼工具箱）](https://github.com/romeo-valois/legal-ai-toolkit) | 诉讼仲裁 | 美国联邦及州法 | github检索 | 2 | 2026-11-20 | — |
-| 63 | [Triage District Court Rulings（联邦地区法院裁判分流）](https://github.com/rlfordon/triage-district-court-rulings) | 司法裁判 | 美国联邦法 | github检索 | 2 | 2026-05-13 | MIT |
-| 64 | [Harvey（AI 律所 Skill）](https://github.com/ma-serra/harvey) | 其他 | 其他 | github检索 | 2 | 2026-03-29 | MIT |
-| 65 | [Midpage Litigation Skills（Codex 诉讼交付 Skills）](https://github.com/midpage-ai/litigation-skills) | 诉讼仲裁 | 美国联邦及州法 | github检索 | 2 | 2026-06-12 | MIT |
-| 66 | [Bluebookify（上下文感知 Bluebook 引注格式化库）](https://github.com/hangingahaw/bluebookify) | 法律检索 | 美国联邦法 | github检索 | 2 | 2026-02-21 | Apache-2.0 |
-| 67 | [OpenCite（自托管美国判例引注核验与引注图谱）](https://github.com/bhubbard/opencite) | 法律检索 | 美国联邦及州法 | github检索 | 2 | 2026-11-09 | MIT |
-| 68 | [Agentic-Law-Firm（虚拟律所式多法域 Agent 编排框架，含美国法）](https://github.com/huodebing-alt/Agentic-Law-Firm) | 其他 | 跨法域（普通法系） | github检索 | 2 | 2026-05-29 | MIT |
-| 69 | [Medical Chart Review Skill（美国医疗病历与 HIPAA 合规 7 项 Agent Skills）](https://github.com/Yar177/medical-chart-review-skill) | 合规 | 美国联邦法 | github检索 | 2 | 2026-12-15 | — |
-| 70 | [Federal Regulations MCP Server（美国联邦法规与规章制定 MCP 服务器）](https://github.com/cyanheads/federal-regulations-mcp-server) | 法律检索 | 美国联邦法 | github检索 | 2 | 2026-12-24 | Apache-2.0 |
-| 71 | [AI Governance Chain（美国联邦与州 AI 治理法规图谱 Agent Skills/MCP）](https://github.com/mathieugouanou/aigovernancechain) | 合规 | 美国联邦及州法 | github检索 | 2 | 2026-12-30 | Apache-2.0 |
-| 72 | [Litigation Writing（诉讼文书写作 Skill）](https://github.com/3orionkings/litigation-writing) | 诉讼仲裁 | 跨法域（普通法系） | github检索 | 1 | 2026-10-20 | MIT |
-| 73 | [Legal Writing Assessment Skill（法律写作评估）](https://github.com/sethchandler/legal-writing-assessment-skill) | 其他 | 跨法域（普通法系） | github检索 | 1 | 2025-10-24 | — |
-| 74 | [Priorbit（美国专利商标 IP 数据库 Skill）](https://github.com/Lawless-Inc/priorbit) | 知识产权 | 美国联邦法 | github检索 | 1 | 2026-11-06 | MIT |
-| 75 | [OpenClaw Legal Skills（法律分析 Skill 集）](https://github.com/duraninci/openclaw-legal-skills) | 其他 | 其他 | github检索 | 1 | 2026-03-04 | MIT |
-| 76 | [AI Legal Team（中型律所法律 Skill 集）](https://github.com/hartmut-ux/ai-legal-team-en) | 非诉业务 | 其他 | github检索 | 1 | 2026-07-01 | — |
-| 77 | [US ELI MCP（美国法律法规与判例检索 MCP 服务器）](https://github.com/matematicsolutions/us-eli-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 1 | 2026-11-21 | Apache-2.0 |
-| 78 | [Legal Toolkit from Andrea（美国诉讼 Skills 工具包）](https://github.com/andreareed2007/legal-toolkit-from-andrea) | 诉讼仲裁 | 美国联邦及州法 | github检索 | 1 | 2026-09-18 | MIT |
-| 79 | [Compliance Copilot（GDPR/HIPAA/CCPA 合规 Skills 与源码扫描）](https://github.com/ESR-style/compliance-copilot) | 合规 | 美国联邦及州法 | github检索 | 1 | 2026-06-21 | MIT |
-| 80 | [CourtListener MCP（Free Law Project 官方判例检索 MCP 服务器）](https://github.com/freelawproject/courtlistener-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 1 | 2026-12-17 | BSD-2-Clause |
-| 81 | [LegalEngineers Skills（美国律所创新与技术合规 10 项 Skills）](https://github.com/Villan2322/legalengineers-skills) | 合规 | 美国联邦及州法 | github检索 | 1 | 2026-09-22 | Apache-2.0 |
-| 82 | [Claude Law（法律 AI 核验与工作流 Skills 库）](https://github.com/ahussnain58k-droid/Claude-Law-Legal-AI-Verification-Workflow-Skills) | 法律检索 | 跨法域（普通法系） | github检索 | 1 | 2026-07-25 | Apache-2.0 |
-| 83 | [HIPAA Audit Skill（美国 HIPAA 合规差距评估 Skill）](https://github.com/Global-Software-Consulting/hipaa-audit-skill) | 合规 | 美国联邦法 | github检索 | 1 | 2026-06-23 | — |
-| 84 | [Fintech Doctor（美国金融科技监管合规源码扫描 Skill）](https://github.com/DanielLambo/fintech-doctor-skill) | 合规 | 美国联邦及州法 | github检索 | 1 | 2026-12-22 | — |
-| 85 | [Open Legal MCP（俄克拉荷马州公开记录法与引注核验离线 MCP 服务器）](https://github.com/ParaProServices/open-legal-mcp) | 法律检索 | 美国州法 | github检索 | 1 | 2026-12-23 | MIT |
-| 86 | [Legal Research Skill（跨法域判例法规与 OFAC 制裁筛查 Skill）](https://github.com/zavora-ai/skill-legal-research) | 法律检索 | 跨法域（普通法系） | github检索 | 1 | 2026-05-31 | — |
-| 87 | [Alice Lex（多法域法律检索、引注核验与虚拟律所 Agent Skills）](https://github.com/YociLam/alice-lex) | 法律检索 | 跨法域（普通法系） | github检索 | 1 | 2026-12-23 | — |
-| 88 | [Cite Placement（法律引注放置与格式转换）](https://github.com/kennethkhoocy/cite-placement) | 法律检索 | 跨法域（普通法系） | github检索 | 1 | 2026-09-04 | MIT |
-| 89 | [Ivo（美国州法与商业法 Skill 套件）](https://github.com/Students-of-Local/ivo) | 非诉业务 | 美国联邦及州法 | github检索 | 1 | 2026-12-24 | MIT |
-| 90 | [Public Records MCP（美国公共记录与法院数据检索）](https://github.com/hunnerchristian4-rgb/public-records-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 1 | 2026-12-24 | MIT |
-| 91 | [Dental Social Media Skills（牙科营销 HIPAA/ADA 合规审查）](https://github.com/sergebulaev/dental-social-media-skills) | 合规 | 美国联邦法 | github检索 | 1 | 2026-12-25 | MIT |
-| 92 | [Lex Machina Pro Skills（美国州与联邦 AI/网络法合规 Agent Skills 套件）](https://github.com/a-vip/lex-machina-skills) | 合规 | 美国联邦及州法 | github检索 | 1 | 2026-12-25 | — |
-| 93 | [LegalServer MCP（美国法律援助案件管理系统只读 MCP 服务器）](https://github.com/MarylandLegalAid/legalserver-mcp) | 非诉业务 | 美国州法 | github检索 | 1 | 2026-12-23 | MIT |
-| 94 | [Privacy, Consumer & AI Law Agent Skill（美欧隐私、消费者与 AI 法合规技能）](https://github.com/asulaj/privacy-consumer-law) | 合规 | 美国联邦及州法 | github检索 | 1 | 2026-12-30 | MIT |
-| 95 | [Eagle: US law as code（美国法形式化计算引擎与 MCP/Claude Skill）](https://github.com/naturalintell/eagle) | 其他 | 美国联邦及州法 | github检索 | 1 | 2026-12-30 | — |
-| 96 | [Import Compliance Assistant（美国电商进口合规 AI 助手与 MCP 工具）](https://github.com/HarveyGH/import-compliance-assistant) | 合规 | 美国联邦法 | github检索 | 1 | 2026-12-29 | — |
-| 97 | [HIPAA Compliance MasterScan（美国数字健康软件合规门禁）](https://github.com/mikenguyendev/hipaa-compliance-masterscan) | 合规 | 美国联邦及州法 | github检索 | 0 | 2026-11-04 | MIT |
-| 98 | [legal-research-courtlistener（德州法律检索 Claude 插件）](https://github.com/Verret-Law-PLLC/legal-research-courtlistener) | 法律检索 | 美国联邦及州法 | github检索 | 0 | 2026-12-10 | MPL-2.0 |
-| 99 | [legal-audit-us（美国网站合规审计 Skill）](https://github.com/legal-scanner/legal-audit-us) | 合规 | 美国联邦及州法 | github检索 | 0 | 2026-08-06 | MIT |
-| 100 | [bluebook-citer（Bluebook 引注格式化）](https://github.com/kvngnsn/bluebook-citer) | 法律检索 | 美国联邦法 | github检索 | 0 | 2026-11-26 | MIT |
-| 101 | [legal-pdf-triage（法律 PDF 索引与截取）](https://github.com/legal-skill-lab/legal-pdf-triage) | 法律检索 | 跨法域（普通法系） | github检索 | 0 | 2026-10-06 | MIT |
-| 102 | [Litigation Skills（诉讼 Skills 合集）](https://github.com/jeffnewberry/litigation-skills) | 诉讼仲裁 | 美国联邦法 | github检索 | 0 | 2026-11-11 | MIT |
-| 103 | [ESI Protocol Generator（电子开示协议生成）](https://github.com/veronica-builds/esi-protocol-generator) | 诉讼仲裁 | 美国联邦法 | github检索 | 0 | 2026-08-25 | — |
-| 104 | [Personal Injury AI Skills（人身伤害律师 Skill 集）](https://github.com/AKGardnerLaw/personal-injury-ai-skills) | 诉讼仲裁 | 美国州法 | github检索 | 0 | 2026-12-11 | Apache-2.0 |
-| 105 | [NY Family Law AI Prompts（纽约家事法提示与 Skill）](https://github.com/sethschraier-sketch/ny-family-law-ai-prompts) | 诉讼仲裁 | 美国州法 | github检索 | 0 | 2026-12-12 | — |
-| 106 | [US Citation Verification（美国判例引注核验）](https://github.com/rlfordon/us-citation-verification) | 法律检索 | 美国联邦法 | github检索 | 0 | 2026-06-29 | MIT |
-| 107 | [US Sleep Regulatory（美国睡眠医疗器械法规 Skill）](https://github.com/allbegray/us-sleep-regulatory) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-10 | — |
-| 108 | [HIPAA Foundation（HIPAA 评估 Skill）](https://github.com/nickzren/hipaa-foundation) | 合规 | 美国联邦法 | github检索 | 0 | 2026-10-06 | MIT |
-| 109 | [Rote Compliance Skills（监管分析 Skill 库）](https://github.com/Rote-Compliance/rote-compliance-skills) | 合规 | 美国联邦法 | github检索 | 0 | 2026-11-28 | Apache-2.0 |
-| 110 | [hipaagentic（医疗软件 HIPAA/PHI 治理 Skill）](https://github.com/drwinslow/hipaagentic) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-06 | MIT |
-| 111 | [PatentFig Skill（专利附图生成 Skill）](https://github.com/TopLocalAI/patentfig-skill) | 知识产权 | 美国联邦法 | github检索 | 0 | 2026-11-16 | MIT |
-| 112 | [PatentAssist（专利律师工作流 Skill）](https://github.com/kvngnsn/patentassist) | 知识产权 | 美国联邦法 | github检索 | 0 | 2026-11-20 | — |
-| 113 | [Giblegal（法律与监管 grounding Skill）](https://github.com/Flipsta/Giblegal) | 其他 | 跨法域（普通法系） | github检索 | 0 | 2026-06-20 | — |
-| 114 | [LexPrism（法律风险管理 Skill 框架）](https://github.com/jh-mmm/LexPrism) | 合规 | 其他 | github检索 | 0 | 2026-09-11 | — |
-| 115 | [Claude Skills Portfolio（法律尽调与起草 Skill）](https://github.com/ogbodoscar-cell/Claude-skills-portfolio) | 非诉业务 | 其他 | github检索 | 0 | 2026-12-05 | — |
-| 116 | [Federal Court AI Skills（联邦法院表格查询与起诉指引 Skills）](https://github.com/williamhorschak-dev/federal-court-ai-skills) | 诉讼仲裁 | 美国联邦法 | github检索 | 0 | 2026-12-07 | MIT |
-| 117 | [Custody Law（美国 50 州儿童监护法 Skill + MCP 连接器）](https://github.com/coparley/custody-law) | 民商事 | 美国州法 | github检索 | 0 | 2026-12-03 | MIT |
-| 118 | [Immigration Firm Skills（美国移民律所运营 Skills）](https://github.com/alex12714/immigration-firm-skills) | 其他 | 美国联邦法 | github检索 | 0 | 2026-09-21 | MIT |
-| 119 | [Visa Docs Checklist（美国签证与绿卡材料清单及期限计算 Skill）](https://github.com/sumit-sakarkar/visa-docs-checklist) | 其他 | 美国联邦法 | github检索 | 0 | 2026-12-13 | MIT |
-| 120 | [GLO Law Plugin（美国法律检索 MCP 连接器 + Skill）](https://github.com/trzz333/glo-law-plugin) | 法律检索 | 美国联邦及州法 | github检索 | 0 | 2026-11-10 | MIT |
-| 121 | [Posner Method（波斯纳式法律分析 Skill）](https://github.com/theharlans/posner-method) | 司法裁判 | 美国联邦法 | github检索 | 0 | 2026-11-17 | — |
-| 122 | [US Federal Lifecycle Skills（美国联邦劳动法员工全周期 Skills）](https://github.com/WenLc/us-federal-lifecycle-skills) | 劳动法 | 美国联邦法 | github检索 | 0 | 2026-08-03 | — |
-| 123 | [HIPAA Guardian（HIPAA 安全规则就绪审计 Skill）](https://github.com/CTO-Side-com/hipaa-guardian) | 合规 | 美国联邦法 | github检索 | 0 | 2026-11-18 | MIT |
-| 124 | [US Legal MCP（美国官方法律与分级判例检索 MCP 服务器）](https://github.com/jurisatlas/us-legal-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 0 | 2026-12-01 | MIT |
-| 125 | [Legal Research Skills（Westlaw/Fastcase/Lexis 法律检索方法论 Skills）](https://github.com/4websec/legal-research-skills) | 法律检索 | 美国州法 | github检索 | 0 | 2026-09-12 | MIT |
-| 126 | [HIPAA Agent Skill（美国 HIPAA 合规 10 项 Agent Skills）](https://github.com/EliasAli0720/HIPAA-agent-skill) | 合规 | 美国联邦法 | github检索 | 0 | 2026-07-26 | MIT |
-| 127 | [Lawyer AI Skills（美国独立执业与小所律师 Claude Skills）](https://github.com/ernie-lgtm/lawyer-ai-skills) | 其他 | 跨法域（普通法系） | github检索 | 0 | 2026-11-26 | CC-BY-4.0 |
-| 128 | [HIPAA Guardrails（美国 HIPAA 医疗软件编码护栏 Skill）](https://github.com/mzsenevi/hipaa-guardrails-skill) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-07 | MIT |
-| 129 | [App Business Review（美国移动应用上架法律与合规审查 Skill）](https://github.com/LorchZachery/app-business-review) | 合规 | 美国联邦及州法 | github检索 | 0 | 2026-12-23 | MIT |
-| 130 | [Business Compliance Kit（美国小企业 2026-2027 合规 8 项 Agent Skills）](https://github.com/LorchZachery/business-compliance-kit) | 合规 | 美国联邦及州法 | github检索 | 0 | 2026-12-23 | MIT |
-| 131 | [App Store Age Verification（美国应用商店年龄验证法合规 Skill）](https://github.com/LorchZachery/app-store-age-verification) | 合规 | 美国州法 | github检索 | 0 | 2026-12-23 | MIT |
-| 132 | [Talk to a Human（加州 AB 1609 客服转人工权利 Skill）](https://github.com/LorchZachery/talk-to-a-human) | 合规 | 美国州法 | github检索 | 0 | 2026-12-23 | MIT |
-| 133 | [DOT Verdict MCP（美国 FMCSA/OSHA/USCG 联邦合规核验 MCP 服务器）](https://github.com/StoicEnso/dotverdict-mcp) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-23 | MIT |
-| 134 | [Paubox Skills（美国 HIPAA 合规邮件 Agent Skills 与 MCP 插件）](https://github.com/Paubox/paubox-skills) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-22 | Apache-2.0 |
-| 135 | [Healthcare Claude Skills（美国 HIPAA 医疗代码 6 项 Claude Code Skills）](https://github.com/slashdevhq/healthcare-claude-skills) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-19 | CC-BY-4.0 |
-| 136 | [phi-delegate（美国 HIPAA PHI 隔离委派 Claude Code 插件）](https://github.com/brianleach/phi-delegate) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-17 | MIT |
-| 137 | [PII-Privacy-Guard（美国 HIPAA/PHI 与 PCI 本地脱敏 Skill + MCP 服务器）](https://github.com/narifin/PII-Privacy-Guard) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-17 | MIT |
-| 138 | [Joral Patent Skills（美国临时专利申请 7 项 Claude Code Skills）](https://github.com/Joral-LLC/joral-patent-skills) | 知识产权 | 美国联邦法 | github检索 | 0 | 2026-12-22 | MIT |
-| 139 | [CourtListener MCP Bridge（美国判例 API 令牌隔离 stdio MCP 桥接器）](https://github.com/joshidell/courtlistener-mcp-bridge) | 法律检索 | 美国联邦及州法 | github检索 | 0 | 2026-12-05 | MIT |
-| 140 | [CourtListener MCP Server（美国判例与卷宗检索 MCP 服务器，L235）](https://github.com/L235/courtlistener-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 0 | 2026-11-30 | — |
-| 141 | [PatentLens Product Search（美国专利候选检索与图文比对 Agent Skill）](https://github.com/PDBen-Auto/patentlens-product-search-skill) | 知识产权 | 美国联邦法 | github检索 | 0 | 2026-12-21 | — |
-| 142 | [Design Patent Search and Design Around（美国外观专利预筛与设计规避 Agent Skill）](https://github.com/PDBen-Auto/design-patent-design-around-skill) | 知识产权 | 美国联邦法 | github检索 | 0 | 2026-12-21 | — |
-| 143 | [legalized（美国 ADA/第 508 条等无障碍法合规扫描 Skills 与 MCP）](https://github.com/mohofo7/legalized) | 合规 | 美国联邦及州法 | github检索 | 0 | 2026-12-23 | — |
-| 144 | [Global Legal Intelligence Research Skill（AI 版权诉讼与全球 AI 法证据优先研究 Skill）](https://github.com/yz4801/global-legal-intelligence-research-skill) | 法律检索 | 跨法域（普通法系） | github检索 | 0 | 2026-08-14 | MIT |
-| 145 | [CourtListener CLI（美国法院数据检索 Skill）](https://github.com/miguelfg/courtlistener-cli) | 法律检索 | 美国联邦及州法 | github检索 | 0 | 2026-10-18 | CC0-1.0 |
-| 146 | [ESI Protocol Generator（电子证据开示协议）](https://github.com/veronicalopezai/esi-protocol-generator) | 诉讼仲裁 | 美国联邦及州法 | github检索 | 0 | 2026-12-17 | — |
-| 147 | [Screenata MCP（合规审计连接器）](https://github.com/Screenata/screenata-mcp) | 合规 | 美国联邦法 | github检索 | 0 | 2026-11-08 | MIT |
-| 148 | [Lexicite Plugin（美国保险恶意拒赔法律检索）](https://github.com/fall-development-rob/lexicite-plugin) | 民商事 | 美国联邦及州法 | github检索 | 0 | 2026-12-23 | — |
-| 149 | [HTSAPI MCP（美国海关关税归类）](https://github.com/rozetyp/htsapi-mcp) | 涉外法律 | 美国联邦法 | github检索 | 0 | 2026-12-23 | MIT |
-| 150 | [CiteCheck Forge（美国联邦民诉规则引注核验）](https://github.com/Qidianyan/citecheck-forge) | 诉讼仲裁 | 美国联邦法 | github检索 | 0 | 2026-12-08 | Apache-2.0 |
-| 151 | [Privacy Compliance Assistant MCP（美国隐私合规）](https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant) | 合规 | 美国联邦及州法 | github检索 | 0 | 2026-12-04 | Apache-2.0 |
-| 152 | [US Statutory Calculators MCP（美国法定计算）](https://github.com/my788525/us-statutory-calculators-mcp) | 民商事 | 美国联邦及州法 | github检索 | 0 | 2026-11-19 | — |
-| 153 | [Real Estate Agent Skills（美国房地产公平住房审查）](https://github.com/mortgagechampkc/real-estate-agent-skills) | 民商事 | 美国州法 | github检索 | 0 | 2026-12-24 | — |
-| 154 | [Captive Index MCP（美国州自保保险法检索与答案核验）](https://github.com/MattBurkhart/captive-index-mcp) | 法律检索 | 美国州法 | github检索 | 0 | 2026-12-22 | MIT |
-| 155 | [US Crypto Law MCP（美国加密资产立法与监管检索）](https://github.com/marginsystems/us-crypto-law-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 0 | 2026-12-24 | MIT |
-| 156 | [Federal Register & Regulatory Alerts Feed（美国联邦公报 MCP）](https://github.com/adminkdsystems-oss/federal-register-mcp) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-23 | — |
-| 157 | [Coverage Appeal Agent（美国 Medicare 覆盖上诉期限代理）](https://github.com/hollandkevint/coverage-appeal-agent) | 行政 | 美国联邦法 | github检索 | 0 | 2026-12-22 | MIT |
-| 158 | [U.S. Bookkeeping Compliance Skill（美国中小企业记账合规 Skill）](https://github.com/aijohnram/us-bookkeeping-compliance-skill) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-23 | — |
-| 159 | [GodParticle Compliance Agent Skills（美国税务与薪酬合规工具）](https://github.com/GodParticle72774/compliance-agent-skills) | 合规 | 美国联邦及州法 | github检索 | 0 | 2026-12-25 | MIT |
-| 160 | [Accounting Skills（马萨诸塞州 LLC 与美国联邦税务合规）](https://github.com/frdminc/accounting-skills) | 合规 | 美国联邦及州法 | github检索 | 0 | 2026-12-24 | MIT |
-| 161 | [Roshi's One Legal MCP（美国法院电子立案与送达 MCP 服务器）](https://github.com/RIAEvangelist/roshi-one-legal-mcp) | 诉讼仲裁 | 美国联邦及州法 | github检索 | 0 | 2026-12-25 | MIT |
-| 162 | [CourtListener Monitor（美国联邦法院新案监控与后续进展跟踪）](https://github.com/kyunglimlydiakim-oss/courtlistener-monitor) | 诉讼仲裁 | 美国联邦法 | github检索 | 0 | 2026-12-26 | — |
-| 163 | [Clinical Trials Workbench Skill（临床试验 HIPAA Safe Harbor 合规分析工作台）](https://github.com/terravic/clinical-trials-workbench-skill) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-22 | Apache-2.0 |
-| 164 | [IPRwise Claude Plugin（美国 USPTO 商标专利检索与全球 IP 规则 Agent Skills）](https://github.com/asimokat/iprwise-claude-eklenti) | 知识产权 | 美国联邦法 | github检索 | 0 | 2026-12-26 | MIT |
-| 165 | [Startup Legal Templates（美国创业公司设立法律模板与只读 MCP）](https://github.com/Colorado-Startups/startup-legal-templates) | 非诉业务 | 美国联邦及州法 | github检索 | 0 | 2026-12-26 | Apache-2.0 |
-| 166 | [Ship Legal（依据代码事实生成隐私政策与服务条款 Agent Skill）](https://github.com/AmaanShikalgar/ship-legal) | 合规 | 美国联邦及州法 | github检索 | 0 | 2026-12-26 | MIT |
-| 167 | [MCP for Law agent skills（美国联邦与州法检索及引注核验 Skills/MCP 插件）](https://github.com/getbeton/mcpforlaw-skills) | 法律检索 | 美国联邦及州法 | github检索 | 0 | 2026-12-28 | MIT |
-| 168 | [PatentRef Skills（美国专利授权与权利要求数据 Agent Skill）](https://github.com/patentref/patentref-skills) | 知识产权 | 美国联邦法 | github检索 | 0 | 2026-12-23 | MIT |
-| 169 | [Clinic Agent Platform（美国 HIPAA 诊所共享 Skills 与 PHI 防护插件示例）](https://github.com/berdyshevol/upwork-demo-w1246-m-clinic-agents) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-17 | MIT |
-| 170 | [Tabular Review（多合同逐条对照表格化审查 Agent Skill）](https://github.com/kevanwee/tabular-review) | 非诉业务 | 跨法域（普通法系） | github检索 | 0 | 2026-12-28 | MIT |
-| 171 | [Patent Fact Check Skills（美国与中国专利号核验及权利要求拆解 Skills）](https://github.com/yczhujian/patent-fact-check-skills) | 知识产权 | 美国联邦法 | github检索 | 0 | 2026-12-27 | Apache-2.0 |
-| 172 | [Pay Transparency MCP Server（美国州与城市招聘薪酬透明合规 MCP 服务器）](https://github.com/steadfeed-dev/steadfeed-pay-transparency-mcp) | 合规 | 美国州法 | github检索 | 0 | 2026-12-27 | MIT |
-| 173 | [Neatly MCP Server（美国与澳大利亚租赁损坏及押金扣款核查 MCP）](https://github.com/AwakeWeb3/neatly-mcp) | 民商事 | 美国联邦及州法 | github检索 | 0 | 2026-12-28 | MIT |
-| 174 | [Gu Legal AI Legal Skills（纽约律所商业租约与 H-1B 自查 Skills）](https://github.com/gulegal/ai-legal-skills) | 民商事 | 美国联邦及州法 | github检索 | 0 | 2026-12-30 | MIT |
-| 175 | [FDAMatrix MedShred（美国 FDA 医疗器械 510(k) 与 QMSR 合规 MCP/Agent Skill）](https://github.com/Brandon-Born/medshred-mcp) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-29 | MIT |
-| 176 | [NextLaw607（纽约州刑法检索与文书起草 Agent 终端）](https://github.com/coden607/nextlaw607) | 刑事 | 美国州法 | github检索 | 0 | 2026-12-30 | MIT |
-| 177 | [B2B & Compliance Intelligence MCP Suite（SEC EDGAR 与 OFAC 制裁筛查 MCP 套件）](https://github.com/aiyoto-myth/b2b-compliance-mcp-suite) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-28 | MIT |
+| 16 | [Vaquill AI for Word（Word 内嵌美国合同审查与法律研究插件）](https://github.com/Vaquill-AI/ms-word-addin) | 民商事 | 美国联邦及州法 | github检索 | 88 | 2026-12-31 | Apache-2.0 |
+| 17 | [Master Claude for Legal（法律团队 Skill 包）](https://github.com/sboghossian/master-claude-for-legal) | 其他 | 美国联邦及州法 | github检索 | 83 | 2026-05-18 | — |
+| 18 | [OpenAgreements（美国实务指南与协议模板库）](https://github.com/open-agreements/open-agreements) | 非诉业务 | 美国联邦及州法 | github检索 | 69 | 2026-12-13 | Apache-2.0 |
+| 19 | [LegalMCP（美国法律检索 MCP 服务）](https://github.com/Mahender22/legal-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 69 | 2026-06-19 | MIT |
+| 20 | [LQ Skills（律师社区法律 Skill 集）](https://github.com/LegalQuants/lq-skills) | 其他 | 美国联邦及州法 | github检索 | 69 | 2026-06-28 | Apache-2.0 |
+| 21 | [DingDuff（美国法律研究连接器）](https://github.com/DingDuff/dingduff-public) | 法律检索 | 美国联邦及州法 | github检索 | 66 | 2026-12-02 | — |
+| 22 | [LPM Skills（法律项目管理 Skill 插件）](https://github.com/legalopsconsulting/lpm-skills) | 其他 | 其他 | github检索 | 61 | 2026-07-05 | Apache-2.0 |
+| 23 | [Skala Legal Skills（初创公司法律 Skill 集）](https://github.com/skala-io/skala-legal-skills) | 非诉业务 | 美国联邦及州法 | github检索 | 53 | 2026-02-10 | Apache-2.0 |
+| 24 | [Legal Ed Agent Skills Hub（哈佛法律教育 Skill  Hub）](https://github.com/harvard-lil/lawskills-hub) | 其他 | 其他 | github检索 | 52 | 2026-10-16 | — |
+| 25 | [Legal Research Skills（法律研究与引注核验）](https://github.com/danepps/legal-research-skills) | 法律检索 | 美国联邦及州法 | github检索 | 50 | 2026-12-13 | MIT |
+| 26 | [Fontes（美国联邦与各州及全球法源实时检索 MCP 服务器）](https://github.com/ykarapazar/fontes) | 法律检索 | 美国联邦及州法 | github检索 | 44 | 2026-12-25 | Apache-2.0 |
+| 27 | [memoforge（法律研究备忘录生成）](https://github.com/gregmos/memoforge) | 法律检索 | 美国联邦及州法 | github检索 | 43 | 2026-09-29 | MIT |
+| 28 | [HeyCounsel Skills Registry（律师社区 Skill 库）](https://github.com/bstevescherer/heycounsel-community) | 其他 | 美国联邦及州法 | github检索 | 43 | 2026-07-30 | MIT |
+| 29 | [Harvey-labs Skills（Parthenon 法律 Agent 任务级 Skills）](https://github.com/TapnTell-AI/awesome-legal-aiagent-skills) | 其他 | 美国联邦及州法 | github检索 | 43 | 2026-06-10 | — |
+| 30 | [Federal Contracting MCPs（美国联邦政府采购与采购法规 MCP 工具集）](https://github.com/1102tools-dev/federal-contracting-mcps) | 合规 | 美国联邦法 | github检索 | 43 | 2026-12-28 | MIT |
+| 31 | [us-legal-mcp（美国法律资料 MCP 连接器）](https://github.com/JamesANZ/us-legal-mcp) | 法律检索 | 美国联邦法 | github检索 | 39 | 2026-12-10 | MIT |
+| 32 | [Deslop（平实英语法律写作 Skill）](https://github.com/fayerman-source/deslop) | 其他 | 跨法域（普通法系） | github检索 | 30 | 2026-10-23 | MIT |
+| 33 | [PermitAI NEPA MCP Toolkit（美国联邦环境审查与许可研究 MCP 工具集）](https://github.com/pnnl/nepa-mcp) | 合规 | 美国联邦法 | github检索 | 24 | 2026-12-22 | BSD-3-Clause |
+| 34 | [Patent Skills（美国专利实务 22 项 Agent Skills）](https://github.com/Obviously-Not/patent-skills) | 知识产权 | 美国联邦法 | github检索 | 21 | 2026-12-19 | MIT-0 |
+| 35 | [fwskillsshare（含 HIPAA/CMMC 合规映射的网络安全 Agent Skills）](https://github.com/mechubsec/fwskillsshare) | 合规 | 美国联邦法 | github检索 | 13 | 2026-12-26 | MIT |
+| 36 | [SEC EDGAR MCP Server（美国证券交易委员会披露文件检索 MCP 服务器）](https://github.com/cyanheads/secedgar-mcp-server) | 法律检索 | 美国联邦法 | github检索 | 13 | 2026-12-28 | Apache-2.0 |
+| 37 | [Vaquill AI US Law MCP（美国法 MCP 服务）](https://github.com/Vaquill-AI/vaquill-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 12 | 2026-12-11 | MIT |
+| 38 | [Themis Skills（民事诉状起草 Skill 栈）](https://github.com/Themis-Legal-Framework/themis-skills) | 诉讼仲裁 | 美国联邦及州法 | github检索 | 10 | 2025-12-28 | MIT |
+| 39 | [GLAW（开源虚拟律所 Agent Skills）](https://github.com/rikitrader/glaw) | 其他 | 美国联邦及州法 | github检索 | 9 | 2026-10-29 | — |
+| 40 | [oh-my-hermes-for-legal-researcher（美国法律检索 Skill）](https://github.com/charliehotel/oh-my-hermes-for-legal-researcher) | 法律检索 | 美国联邦及州法 | github检索 | 8 | 2026-05-16 | Apache-2.0 |
+| 41 | [HIPAA Guardian（HIPAA 合规扫描 Skill）](https://github.com/1Mangesh1/hipaa-guardian) | 合规 | 美国联邦法 | github检索 | 8 | 2026-06-23 | MIT |
+| 42 | [CourtListener MCP（美国判例检索与引注核验 MCP 服务器）](https://github.com/DefendTheDisabled/courtlistener-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 7 | 2026-03-07 | MIT |
+| 43 | [Security Skills（HIPAA/FDCPA/TCPA 合规安全审计 Skills）](https://github.com/rico2035/security-skills) | 合规 | 美国联邦法 | github检索 | 7 | 2026-09-01 | MIT |
+| 44 | [The Missing Link（网页案件识别与 CourtListener 跳转浏览器插件）](https://github.com/rlfordon/the-missing-link) | 法律检索 | 美国联邦及州法 | github检索 | 6 | 2026-06-29 | MIT |
+| 45 | [Visa & Immigration Application Support（多法域签证移民申请分析 Skill）](https://github.com/dungnotnull/visa-immigration-application-support-agent-skill) | 涉外法律 | 跨法域（普通法系） | github检索 | 6 | 2026-07-06 | — |
+| 46 | [Open Legal Compliance MCP（美国联邦/州法与多法域合规检索 MCP 服务器）](https://github.com/TCoder920/open-legal-compliance-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 6 | 2025-12-08 | MIT |
+| 47 | [Grimoire（金融/法律/咨询 Skill 库）](https://github.com/Xeebs/grimoire) | 其他 | 美国联邦及州法 | github检索 | 6 | 2026-12-25 | — |
+| 48 | [CourtListener Citations MCP（美国判例引注核验 MCP 服务器）](https://github.com/john-walkoe/courtlistener_citations_mcp) | 法律检索 | 美国联邦及州法 | github检索 | 5 | 2026-04-13 | MIT |
+| 49 | [CourtListener MCP Server（美国判例与 eCFR 联邦法规 MCP 服务器，Vaquill）](https://github.com/Vaquill-AI/courtlistener-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 5 | 2026-09-06 | MIT |
+| 50 | [Chronology（普通法系诉讼时间线构建与引注核验）](https://github.com/kevanwee/chronology) | 诉讼仲裁 | 跨法域（普通法系） | github检索 | 5 | 2026-12-24 | MIT |
+| 51 | [Legal Scholarship Skills（法律学术写作 Skills）](https://github.com/kennethkhoocy/legal-scholarship-skills) | 其他 | 跨法域（普通法系） | github检索 | 4 | 2026-09-04 | MIT |
+| 52 | [Bluebook Cite（Bluebook 21 版引注修复与核验）](https://github.com/delschlangen/bluebook-cite) | 法律检索 | 美国联邦及州法 | github检索 | 4 | 2026-11-28 | MIT |
+| 53 | [Compliance Agent Skills（美国合规审计 Agent Skills）](https://github.com/vaquarkhan/compliance-agent-skills) | 合规 | 美国联邦及州法 | github检索 | 4 | 2026-08-24 | MIT |
+| 54 | [Personal Insurance Contract Review Advisor（美国个人保险合同审查 Skill）](https://github.com/dungnotnull/insurance-contract-review-advisor-agent-skill) | 民商事 | 其他 | github检索 | 4 | 2026-08-13 | MIT |
+| 55 | [CourtListener MCP Server（美国判例与联邦法院记录 MCP 服务器，cyanheads）](https://github.com/cyanheads/courtlistener-mcp-server) | 法律检索 | 美国联邦及州法 | github检索 | 4 | 2026-11-21 | Apache-2.0 |
+| 56 | [Estate Planning Legal MCPs（美国遗产规划律所业务系统 MCP 连接器）](https://github.com/redwoodmeridian/ep-legal-mcps) | 非诉业务 | 美国州法 | github检索 | 4 | 2026-07-24 | MIT |
+| 57 | [Arthur Legal MCP（美国联邦法律检索）](https://github.com/beerbottle90/arthurlegal-mcp) | 法律检索 | 美国联邦法 | github检索 | 4 | 2026-12-23 | MIT |
+| 58 | [Wisconsin Legal AI Skills（威斯康星州法院文书 AI Skills）](https://github.com/williamhorschak-dev/wisconsin-legal-ai-skills) | 诉讼仲裁 | 美国州法 | github检索 | 3 | 2026-12-13 | MIT |
+| 59 | [Legal Research（跨法域引注核验法律研究 Skill）](https://github.com/Flosters/legal-research) | 法律检索 | 跨法域（普通法系） | github检索 | 3 | 2026-07-06 | MIT |
+| 60 | [Law Firm Skills by Sam Mollaei（美国律所运营 Agent Skills 套件）](https://github.com/sammollaei/law-firm-skills) | 非诉业务 | 其他 | github检索 | 3 | 2026-12-23 | MIT |
+| 61 | [Attorney-Workflow Agent Skills Library（律师维护的美国法工作流 Agent Skills 库）](https://github.com/amanuelmamo7/Skills) | 其他 | 美国联邦及州法 | github检索 | 3 | 2026-12-27 | — |
+| 62 | [Law Citation Checker（法律引注核验 Skill）](https://github.com/aaronbrynildson/law-citation-skill) | 法律检索 | 跨法域（普通法系） | github检索 | 2 | 2026-06-13 | MIT |
+| 63 | [Legal AI Toolkit（民事诉讼工具箱）](https://github.com/romeo-valois/legal-ai-toolkit) | 诉讼仲裁 | 美国联邦及州法 | github检索 | 2 | 2026-11-20 | — |
+| 64 | [Triage District Court Rulings（联邦地区法院裁判分流）](https://github.com/rlfordon/triage-district-court-rulings) | 司法裁判 | 美国联邦法 | github检索 | 2 | 2026-05-13 | MIT |
+| 65 | [Harvey（AI 律所 Skill）](https://github.com/ma-serra/harvey) | 其他 | 其他 | github检索 | 2 | 2026-03-29 | MIT |
+| 66 | [Midpage Litigation Skills（Codex 诉讼交付 Skills）](https://github.com/midpage-ai/litigation-skills) | 诉讼仲裁 | 美国联邦及州法 | github检索 | 2 | 2026-06-12 | MIT |
+| 67 | [Bluebookify（上下文感知 Bluebook 引注格式化库）](https://github.com/hangingahaw/bluebookify) | 法律检索 | 美国联邦法 | github检索 | 2 | 2026-02-21 | Apache-2.0 |
+| 68 | [OpenCite（自托管美国判例引注核验与引注图谱）](https://github.com/bhubbard/opencite) | 法律检索 | 美国联邦及州法 | github检索 | 2 | 2026-11-09 | MIT |
+| 69 | [Agentic-Law-Firm（虚拟律所式多法域 Agent 编排框架，含美国法）](https://github.com/huodebing-alt/Agentic-Law-Firm) | 其他 | 跨法域（普通法系） | github检索 | 2 | 2026-05-29 | MIT |
+| 70 | [Medical Chart Review Skill（美国医疗病历与 HIPAA 合规 7 项 Agent Skills）](https://github.com/Yar177/medical-chart-review-skill) | 合规 | 美国联邦法 | github检索 | 2 | 2026-12-15 | — |
+| 71 | [Federal Regulations MCP Server（美国联邦法规与规章制定 MCP 服务器）](https://github.com/cyanheads/federal-regulations-mcp-server) | 法律检索 | 美国联邦法 | github检索 | 2 | 2026-12-24 | Apache-2.0 |
+| 72 | [AI Governance Chain（美国联邦与州 AI 治理法规图谱 Agent Skills/MCP）](https://github.com/mathieugouanou/aigovernancechain) | 合规 | 美国联邦及州法 | github检索 | 2 | 2026-12-30 | Apache-2.0 |
+| 73 | [Litigation Writing（诉讼文书写作 Skill）](https://github.com/3orionkings/litigation-writing) | 诉讼仲裁 | 跨法域（普通法系） | github检索 | 1 | 2026-10-20 | MIT |
+| 74 | [Legal Writing Assessment Skill（法律写作评估）](https://github.com/sethchandler/legal-writing-assessment-skill) | 其他 | 跨法域（普通法系） | github检索 | 1 | 2025-10-24 | — |
+| 75 | [Priorbit（美国专利商标 IP 数据库 Skill）](https://github.com/Lawless-Inc/priorbit) | 知识产权 | 美国联邦法 | github检索 | 1 | 2026-11-06 | MIT |
+| 76 | [OpenClaw Legal Skills（法律分析 Skill 集）](https://github.com/duraninci/openclaw-legal-skills) | 其他 | 其他 | github检索 | 1 | 2026-03-04 | MIT |
+| 77 | [AI Legal Team（中型律所法律 Skill 集）](https://github.com/hartmut-ux/ai-legal-team-en) | 非诉业务 | 其他 | github检索 | 1 | 2026-07-01 | — |
+| 78 | [US ELI MCP（美国法律法规与判例检索 MCP 服务器）](https://github.com/matematicsolutions/us-eli-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 1 | 2026-11-21 | Apache-2.0 |
+| 79 | [Legal Toolkit from Andrea（美国诉讼 Skills 工具包）](https://github.com/andreareed2007/legal-toolkit-from-andrea) | 诉讼仲裁 | 美国联邦及州法 | github检索 | 1 | 2026-09-18 | MIT |
+| 80 | [Compliance Copilot（GDPR/HIPAA/CCPA 合规 Skills 与源码扫描）](https://github.com/ESR-style/compliance-copilot) | 合规 | 美国联邦及州法 | github检索 | 1 | 2026-06-21 | MIT |
+| 81 | [CourtListener MCP（Free Law Project 官方判例检索 MCP 服务器）](https://github.com/freelawproject/courtlistener-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 1 | 2026-12-17 | BSD-2-Clause |
+| 82 | [LegalEngineers Skills（美国律所创新与技术合规 10 项 Skills）](https://github.com/Villan2322/legalengineers-skills) | 合规 | 美国联邦及州法 | github检索 | 1 | 2026-09-22 | Apache-2.0 |
+| 83 | [Claude Law（法律 AI 核验与工作流 Skills 库）](https://github.com/ahussnain58k-droid/Claude-Law-Legal-AI-Verification-Workflow-Skills) | 法律检索 | 跨法域（普通法系） | github检索 | 1 | 2026-07-25 | Apache-2.0 |
+| 84 | [HIPAA Audit Skill（美国 HIPAA 合规差距评估 Skill）](https://github.com/Global-Software-Consulting/hipaa-audit-skill) | 合规 | 美国联邦法 | github检索 | 1 | 2026-06-23 | — |
+| 85 | [Fintech Doctor（美国金融科技监管合规源码扫描 Skill）](https://github.com/DanielLambo/fintech-doctor-skill) | 合规 | 美国联邦及州法 | github检索 | 1 | 2026-12-22 | — |
+| 86 | [Open Legal MCP（俄克拉荷马州公开记录法与引注核验离线 MCP 服务器）](https://github.com/ParaProServices/open-legal-mcp) | 法律检索 | 美国州法 | github检索 | 1 | 2026-12-23 | MIT |
+| 87 | [Legal Research Skill（跨法域判例法规与 OFAC 制裁筛查 Skill）](https://github.com/zavora-ai/skill-legal-research) | 法律检索 | 跨法域（普通法系） | github检索 | 1 | 2026-05-31 | — |
+| 88 | [Alice Lex（多法域法律检索、引注核验与虚拟律所 Agent Skills）](https://github.com/YociLam/alice-lex) | 法律检索 | 跨法域（普通法系） | github检索 | 1 | 2026-12-23 | — |
+| 89 | [Cite Placement（法律引注放置与格式转换）](https://github.com/kennethkhoocy/cite-placement) | 法律检索 | 跨法域（普通法系） | github检索 | 1 | 2026-09-04 | MIT |
+| 90 | [Ivo（美国州法与商业法 Skill 套件）](https://github.com/Students-of-Local/ivo) | 非诉业务 | 美国联邦及州法 | github检索 | 1 | 2026-12-24 | MIT |
+| 91 | [Public Records MCP（美国公共记录与法院数据检索）](https://github.com/hunnerchristian4-rgb/public-records-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 1 | 2026-12-24 | MIT |
+| 92 | [Dental Social Media Skills（牙科营销 HIPAA/ADA 合规审查）](https://github.com/sergebulaev/dental-social-media-skills) | 合规 | 美国联邦法 | github检索 | 1 | 2026-12-25 | MIT |
+| 93 | [Lex Machina Pro Skills（美国州与联邦 AI/网络法合规 Agent Skills 套件）](https://github.com/a-vip/lex-machina-skills) | 合规 | 美国联邦及州法 | github检索 | 1 | 2026-12-25 | — |
+| 94 | [LegalServer MCP（美国法律援助案件管理系统只读 MCP 服务器）](https://github.com/MarylandLegalAid/legalserver-mcp) | 非诉业务 | 美国州法 | github检索 | 1 | 2026-12-23 | MIT |
+| 95 | [Privacy, Consumer & AI Law Agent Skill（美欧隐私、消费者与 AI 法合规技能）](https://github.com/asulaj/privacy-consumer-law) | 合规 | 美国联邦及州法 | github检索 | 1 | 2026-12-30 | MIT |
+| 96 | [Eagle: US law as code（美国法形式化计算引擎与 MCP/Claude Skill）](https://github.com/naturalintell/eagle) | 其他 | 美国联邦及州法 | github检索 | 1 | 2026-12-30 | — |
+| 97 | [Import Compliance Assistant（美国电商进口合规 AI 助手与 MCP 工具）](https://github.com/HarveyGH/import-compliance-assistant) | 合规 | 美国联邦法 | github检索 | 1 | 2026-12-29 | — |
+| 98 | [HIPAA Compliance MasterScan（美国数字健康软件合规门禁）](https://github.com/mikenguyendev/hipaa-compliance-masterscan) | 合规 | 美国联邦及州法 | github检索 | 0 | 2026-11-04 | MIT |
+| 99 | [legal-research-courtlistener（德州法律检索 Claude 插件）](https://github.com/Verret-Law-PLLC/legal-research-courtlistener) | 法律检索 | 美国联邦及州法 | github检索 | 0 | 2026-12-10 | MPL-2.0 |
+| 100 | [legal-audit-us（美国网站合规审计 Skill）](https://github.com/legal-scanner/legal-audit-us) | 合规 | 美国联邦及州法 | github检索 | 0 | 2026-08-06 | MIT |
+| 101 | [bluebook-citer（Bluebook 引注格式化）](https://github.com/kvngnsn/bluebook-citer) | 法律检索 | 美国联邦法 | github检索 | 0 | 2026-11-26 | MIT |
+| 102 | [legal-pdf-triage（法律 PDF 索引与截取）](https://github.com/legal-skill-lab/legal-pdf-triage) | 法律检索 | 跨法域（普通法系） | github检索 | 0 | 2026-10-06 | MIT |
+| 103 | [Litigation Skills（诉讼 Skills 合集）](https://github.com/jeffnewberry/litigation-skills) | 诉讼仲裁 | 美国联邦法 | github检索 | 0 | 2026-11-11 | MIT |
+| 104 | [ESI Protocol Generator（电子开示协议生成）](https://github.com/veronica-builds/esi-protocol-generator) | 诉讼仲裁 | 美国联邦法 | github检索 | 0 | 2026-08-25 | — |
+| 105 | [Personal Injury AI Skills（人身伤害律师 Skill 集）](https://github.com/AKGardnerLaw/personal-injury-ai-skills) | 诉讼仲裁 | 美国州法 | github检索 | 0 | 2026-12-11 | Apache-2.0 |
+| 106 | [NY Family Law AI Prompts（纽约家事法提示与 Skill）](https://github.com/sethschraier-sketch/ny-family-law-ai-prompts) | 诉讼仲裁 | 美国州法 | github检索 | 0 | 2026-12-12 | — |
+| 107 | [US Citation Verification（美国判例引注核验）](https://github.com/rlfordon/us-citation-verification) | 法律检索 | 美国联邦法 | github检索 | 0 | 2026-06-29 | MIT |
+| 108 | [US Sleep Regulatory（美国睡眠医疗器械法规 Skill）](https://github.com/allbegray/us-sleep-regulatory) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-10 | — |
+| 109 | [HIPAA Foundation（HIPAA 评估 Skill）](https://github.com/nickzren/hipaa-foundation) | 合规 | 美国联邦法 | github检索 | 0 | 2026-10-06 | MIT |
+| 110 | [Rote Compliance Skills（监管分析 Skill 库）](https://github.com/Rote-Compliance/rote-compliance-skills) | 合规 | 美国联邦法 | github检索 | 0 | 2026-11-28 | Apache-2.0 |
+| 111 | [hipaagentic（医疗软件 HIPAA/PHI 治理 Skill）](https://github.com/drwinslow/hipaagentic) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-06 | MIT |
+| 112 | [PatentFig Skill（专利附图生成 Skill）](https://github.com/TopLocalAI/patentfig-skill) | 知识产权 | 美国联邦法 | github检索 | 0 | 2026-11-16 | MIT |
+| 113 | [PatentAssist（专利律师工作流 Skill）](https://github.com/kvngnsn/patentassist) | 知识产权 | 美国联邦法 | github检索 | 0 | 2026-11-20 | — |
+| 114 | [Giblegal（法律与监管 grounding Skill）](https://github.com/Flipsta/Giblegal) | 其他 | 跨法域（普通法系） | github检索 | 0 | 2026-06-20 | — |
+| 115 | [LexPrism（法律风险管理 Skill 框架）](https://github.com/jh-mmm/LexPrism) | 合规 | 其他 | github检索 | 0 | 2026-09-11 | — |
+| 116 | [Claude Skills Portfolio（法律尽调与起草 Skill）](https://github.com/ogbodoscar-cell/Claude-skills-portfolio) | 非诉业务 | 其他 | github检索 | 0 | 2026-12-05 | — |
+| 117 | [Federal Court AI Skills（联邦法院表格查询与起诉指引 Skills）](https://github.com/williamhorschak-dev/federal-court-ai-skills) | 诉讼仲裁 | 美国联邦法 | github检索 | 0 | 2026-12-07 | MIT |
+| 118 | [Custody Law（美国 50 州儿童监护法 Skill + MCP 连接器）](https://github.com/coparley/custody-law) | 民商事 | 美国州法 | github检索 | 0 | 2026-12-03 | MIT |
+| 119 | [Immigration Firm Skills（美国移民律所运营 Skills）](https://github.com/alex12714/immigration-firm-skills) | 其他 | 美国联邦法 | github检索 | 0 | 2026-09-21 | MIT |
+| 120 | [Visa Docs Checklist（美国签证与绿卡材料清单及期限计算 Skill）](https://github.com/sumit-sakarkar/visa-docs-checklist) | 其他 | 美国联邦法 | github检索 | 0 | 2026-12-13 | MIT |
+| 121 | [GLO Law Plugin（美国法律检索 MCP 连接器 + Skill）](https://github.com/trzz333/glo-law-plugin) | 法律检索 | 美国联邦及州法 | github检索 | 0 | 2026-11-10 | MIT |
+| 122 | [Posner Method（波斯纳式法律分析 Skill）](https://github.com/theharlans/posner-method) | 司法裁判 | 美国联邦法 | github检索 | 0 | 2026-11-17 | — |
+| 123 | [US Federal Lifecycle Skills（美国联邦劳动法员工全周期 Skills）](https://github.com/WenLc/us-federal-lifecycle-skills) | 劳动法 | 美国联邦法 | github检索 | 0 | 2026-08-03 | — |
+| 124 | [HIPAA Guardian（HIPAA 安全规则就绪审计 Skill）](https://github.com/CTO-Side-com/hipaa-guardian) | 合规 | 美国联邦法 | github检索 | 0 | 2026-11-18 | MIT |
+| 125 | [US Legal MCP（美国官方法律与分级判例检索 MCP 服务器）](https://github.com/jurisatlas/us-legal-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 0 | 2026-12-01 | MIT |
+| 126 | [Legal Research Skills（Westlaw/Fastcase/Lexis 法律检索方法论 Skills）](https://github.com/4websec/legal-research-skills) | 法律检索 | 美国州法 | github检索 | 0 | 2026-09-12 | MIT |
+| 127 | [HIPAA Agent Skill（美国 HIPAA 合规 10 项 Agent Skills）](https://github.com/EliasAli0720/HIPAA-agent-skill) | 合规 | 美国联邦法 | github检索 | 0 | 2026-07-26 | MIT |
+| 128 | [Lawyer AI Skills（美国独立执业与小所律师 Claude Skills）](https://github.com/ernie-lgtm/lawyer-ai-skills) | 其他 | 跨法域（普通法系） | github检索 | 0 | 2026-11-26 | CC-BY-4.0 |
+| 129 | [HIPAA Guardrails（美国 HIPAA 医疗软件编码护栏 Skill）](https://github.com/mzsenevi/hipaa-guardrails-skill) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-07 | MIT |
+| 130 | [App Business Review（美国移动应用上架法律与合规审查 Skill）](https://github.com/LorchZachery/app-business-review) | 合规 | 美国联邦及州法 | github检索 | 0 | 2026-12-23 | MIT |
+| 131 | [Business Compliance Kit（美国小企业 2026-2027 合规 8 项 Agent Skills）](https://github.com/LorchZachery/business-compliance-kit) | 合规 | 美国联邦及州法 | github检索 | 0 | 2026-12-23 | MIT |
+| 132 | [App Store Age Verification（美国应用商店年龄验证法合规 Skill）](https://github.com/LorchZachery/app-store-age-verification) | 合规 | 美国州法 | github检索 | 0 | 2026-12-23 | MIT |
+| 133 | [Talk to a Human（加州 AB 1609 客服转人工权利 Skill）](https://github.com/LorchZachery/talk-to-a-human) | 合规 | 美国州法 | github检索 | 0 | 2026-12-23 | MIT |
+| 134 | [DOT Verdict MCP（美国 FMCSA/OSHA/USCG 联邦合规核验 MCP 服务器）](https://github.com/StoicEnso/dotverdict-mcp) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-23 | MIT |
+| 135 | [Paubox Skills（美国 HIPAA 合规邮件 Agent Skills 与 MCP 插件）](https://github.com/Paubox/paubox-skills) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-22 | Apache-2.0 |
+| 136 | [Healthcare Claude Skills（美国 HIPAA 医疗代码 6 项 Claude Code Skills）](https://github.com/slashdevhq/healthcare-claude-skills) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-19 | CC-BY-4.0 |
+| 137 | [phi-delegate（美国 HIPAA PHI 隔离委派 Claude Code 插件）](https://github.com/brianleach/phi-delegate) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-17 | MIT |
+| 138 | [PII-Privacy-Guard（美国 HIPAA/PHI 与 PCI 本地脱敏 Skill + MCP 服务器）](https://github.com/narifin/PII-Privacy-Guard) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-17 | MIT |
+| 139 | [Joral Patent Skills（美国临时专利申请 7 项 Claude Code Skills）](https://github.com/Joral-LLC/joral-patent-skills) | 知识产权 | 美国联邦法 | github检索 | 0 | 2026-12-22 | MIT |
+| 140 | [CourtListener MCP Bridge（美国判例 API 令牌隔离 stdio MCP 桥接器）](https://github.com/joshidell/courtlistener-mcp-bridge) | 法律检索 | 美国联邦及州法 | github检索 | 0 | 2026-12-05 | MIT |
+| 141 | [CourtListener MCP Server（美国判例与卷宗检索 MCP 服务器，L235）](https://github.com/L235/courtlistener-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 0 | 2026-11-30 | — |
+| 142 | [PatentLens Product Search（美国专利候选检索与图文比对 Agent Skill）](https://github.com/PDBen-Auto/patentlens-product-search-skill) | 知识产权 | 美国联邦法 | github检索 | 0 | 2026-12-21 | — |
+| 143 | [Design Patent Search and Design Around（美国外观专利预筛与设计规避 Agent Skill）](https://github.com/PDBen-Auto/design-patent-design-around-skill) | 知识产权 | 美国联邦法 | github检索 | 0 | 2026-12-21 | — |
+| 144 | [legalized（美国 ADA/第 508 条等无障碍法合规扫描 Skills 与 MCP）](https://github.com/mohofo7/legalized) | 合规 | 美国联邦及州法 | github检索 | 0 | 2026-12-23 | — |
+| 145 | [Global Legal Intelligence Research Skill（AI 版权诉讼与全球 AI 法证据优先研究 Skill）](https://github.com/yz4801/global-legal-intelligence-research-skill) | 法律检索 | 跨法域（普通法系） | github检索 | 0 | 2026-08-14 | MIT |
+| 146 | [CourtListener CLI（美国法院数据检索 Skill）](https://github.com/miguelfg/courtlistener-cli) | 法律检索 | 美国联邦及州法 | github检索 | 0 | 2026-10-18 | CC0-1.0 |
+| 147 | [ESI Protocol Generator（电子证据开示协议）](https://github.com/veronicalopezai/esi-protocol-generator) | 诉讼仲裁 | 美国联邦及州法 | github检索 | 0 | 2026-12-17 | — |
+| 148 | [Screenata MCP（合规审计连接器）](https://github.com/Screenata/screenata-mcp) | 合规 | 美国联邦法 | github检索 | 0 | 2026-11-08 | MIT |
+| 149 | [Lexicite Plugin（美国保险恶意拒赔法律检索）](https://github.com/fall-development-rob/lexicite-plugin) | 民商事 | 美国联邦及州法 | github检索 | 0 | 2026-12-23 | — |
+| 150 | [HTSAPI MCP（美国海关关税归类）](https://github.com/rozetyp/htsapi-mcp) | 涉外法律 | 美国联邦法 | github检索 | 0 | 2026-12-23 | MIT |
+| 151 | [CiteCheck Forge（美国联邦民诉规则引注核验）](https://github.com/Qidianyan/citecheck-forge) | 诉讼仲裁 | 美国联邦法 | github检索 | 0 | 2026-12-08 | Apache-2.0 |
+| 152 | [Privacy Compliance Assistant MCP（美国隐私合规）](https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant) | 合规 | 美国联邦及州法 | github检索 | 0 | 2026-12-04 | Apache-2.0 |
+| 153 | [US Statutory Calculators MCP（美国法定计算）](https://github.com/my788525/us-statutory-calculators-mcp) | 民商事 | 美国联邦及州法 | github检索 | 0 | 2026-11-19 | — |
+| 154 | [Real Estate Agent Skills（美国房地产公平住房审查）](https://github.com/mortgagechampkc/real-estate-agent-skills) | 民商事 | 美国州法 | github检索 | 0 | 2026-12-24 | — |
+| 155 | [Captive Index MCP（美国州自保保险法检索与答案核验）](https://github.com/MattBurkhart/captive-index-mcp) | 法律检索 | 美国州法 | github检索 | 0 | 2026-12-22 | MIT |
+| 156 | [US Crypto Law MCP（美国加密资产立法与监管检索）](https://github.com/marginsystems/us-crypto-law-mcp) | 法律检索 | 美国联邦及州法 | github检索 | 0 | 2026-12-24 | MIT |
+| 157 | [Federal Register & Regulatory Alerts Feed（美国联邦公报 MCP）](https://github.com/adminkdsystems-oss/federal-register-mcp) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-23 | — |
+| 158 | [Coverage Appeal Agent（美国 Medicare 覆盖上诉期限代理）](https://github.com/hollandkevint/coverage-appeal-agent) | 行政 | 美国联邦法 | github检索 | 0 | 2026-12-22 | MIT |
+| 159 | [U.S. Bookkeeping Compliance Skill（美国中小企业记账合规 Skill）](https://github.com/aijohnram/us-bookkeeping-compliance-skill) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-23 | — |
+| 160 | [GodParticle Compliance Agent Skills（美国税务与薪酬合规工具）](https://github.com/GodParticle72774/compliance-agent-skills) | 合规 | 美国联邦及州法 | github检索 | 0 | 2026-12-25 | MIT |
+| 161 | [Accounting Skills（马萨诸塞州 LLC 与美国联邦税务合规）](https://github.com/frdminc/accounting-skills) | 合规 | 美国联邦及州法 | github检索 | 0 | 2026-12-24 | MIT |
+| 162 | [Roshi's One Legal MCP（美国法院电子立案与送达 MCP 服务器）](https://github.com/RIAEvangelist/roshi-one-legal-mcp) | 诉讼仲裁 | 美国联邦及州法 | github检索 | 0 | 2026-12-25 | MIT |
+| 163 | [CourtListener Monitor（美国联邦法院新案监控与后续进展跟踪）](https://github.com/kyunglimlydiakim-oss/courtlistener-monitor) | 诉讼仲裁 | 美国联邦法 | github检索 | 0 | 2026-12-26 | — |
+| 164 | [Clinical Trials Workbench Skill（临床试验 HIPAA Safe Harbor 合规分析工作台）](https://github.com/terravic/clinical-trials-workbench-skill) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-22 | Apache-2.0 |
+| 165 | [IPRwise Claude Plugin（美国 USPTO 商标专利检索与全球 IP 规则 Agent Skills）](https://github.com/asimokat/iprwise-claude-eklenti) | 知识产权 | 美国联邦法 | github检索 | 0 | 2026-12-26 | MIT |
+| 166 | [Startup Legal Templates（美国创业公司设立法律模板与只读 MCP）](https://github.com/Colorado-Startups/startup-legal-templates) | 非诉业务 | 美国联邦及州法 | github检索 | 0 | 2026-12-26 | Apache-2.0 |
+| 167 | [Ship Legal（依据代码事实生成隐私政策与服务条款 Agent Skill）](https://github.com/AmaanShikalgar/ship-legal) | 合规 | 美国联邦及州法 | github检索 | 0 | 2026-12-26 | MIT |
+| 168 | [MCP for Law agent skills（美国联邦与州法检索及引注核验 Skills/MCP 插件）](https://github.com/getbeton/mcpforlaw-skills) | 法律检索 | 美国联邦及州法 | github检索 | 0 | 2026-12-28 | MIT |
+| 169 | [PatentRef Skills（美国专利授权与权利要求数据 Agent Skill）](https://github.com/patentref/patentref-skills) | 知识产权 | 美国联邦法 | github检索 | 0 | 2026-12-23 | MIT |
+| 170 | [Clinic Agent Platform（美国 HIPAA 诊所共享 Skills 与 PHI 防护插件示例）](https://github.com/berdyshevol/upwork-demo-w1246-m-clinic-agents) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-17 | MIT |
+| 171 | [Tabular Review（多合同逐条对照表格化审查 Agent Skill）](https://github.com/kevanwee/tabular-review) | 非诉业务 | 跨法域（普通法系） | github检索 | 0 | 2026-12-28 | MIT |
+| 172 | [Patent Fact Check Skills（美国与中国专利号核验及权利要求拆解 Skills）](https://github.com/yczhujian/patent-fact-check-skills) | 知识产权 | 美国联邦法 | github检索 | 0 | 2026-12-27 | Apache-2.0 |
+| 173 | [Pay Transparency MCP Server（美国州与城市招聘薪酬透明合规 MCP 服务器）](https://github.com/steadfeed-dev/steadfeed-pay-transparency-mcp) | 合规 | 美国州法 | github检索 | 0 | 2026-12-27 | MIT |
+| 174 | [Neatly MCP Server（美国与澳大利亚租赁损坏及押金扣款核查 MCP）](https://github.com/AwakeWeb3/neatly-mcp) | 民商事 | 美国联邦及州法 | github检索 | 0 | 2026-12-28 | MIT |
+| 175 | [Gu Legal AI Legal Skills（纽约律所商业租约与 H-1B 自查 Skills）](https://github.com/gulegal/ai-legal-skills) | 民商事 | 美国联邦及州法 | github检索 | 0 | 2026-12-30 | MIT |
+| 176 | [FDAMatrix MedShred（美国 FDA 医疗器械 510(k) 与 QMSR 合规 MCP/Agent Skill）](https://github.com/Brandon-Born/medshred-mcp) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-29 | MIT |
+| 177 | [NextLaw607（纽约州刑法检索与文书起草 Agent 终端）](https://github.com/coden607/nextlaw607) | 刑事 | 美国州法 | github检索 | 0 | 2026-12-30 | MIT |
+| 178 | [B2B & Compliance Intelligence MCP Suite（SEC EDGAR 与 OFAC 制裁筛查 MCP 套件）](https://github.com/aiyoto-myth/b2b-compliance-mcp-suite) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-28 | MIT |
+| 179 | [PreventX HSE Law Library（美国职业安全健康法条库 MCP/Agent Skill）](https://github.com/preventx-hse/hse-law) | 合规 | 美国联邦及州法 | github检索 | 0 | 2026-12-28 | MIT |
+| 180 | [comply.wiki for AI agents（合规清单只读 MCP 与 Agent Skill 插件）](https://github.com/loruorg/comply-wiki-agent-plugin) | 合规 | 美国联邦及州法 | github检索 | 0 | 2026-12-30 | MIT |
+| 181 | [Neuramance Claude Code Plugins（美国联邦登记核验 MCP 与 Skill 插件市场）](https://github.com/NeuramanceHQ/neuramance-claude-plugins) | 合规 | 美国联邦法 | github检索 | 0 | 2026-12-29 | MIT |
+| 182 | [Market Position Lookup（美国合同条款市场存量实证 Claude Skill）](https://github.com/wnallen/market-position-lookup) | 民商事 | 美国联邦及州法 | github检索 | 0 | 2026-12-31 | — |
 
 ## 项目详情
 
@@ -599,7 +604,34 @@ GitHub API：；<https://api.github.com/repos/blakeox/courtlistener-mcp>；项�
 
 </details>
 
-### 16. [Master Claude for Legal（法律团队 Skill 包）](https://github.com/sboghossian/master-claude-for-legal)
+### 16. [Vaquill AI for Word（Word 内嵌美国合同审查与法律研究插件）](https://github.com/Vaquill-AI/ms-word-addin)
+
+- **登记序号**：178（登记表中的原始序号）
+- **开发主体**：Vaquill AI
+- **产品 / 平台**：Microsoft Word 任务窗格插件（Office.js add-in，Hosted 与 Community 两版）
+- **领域 / 法域**：民商事 / 美国联邦及州法
+- **能力规模**：4个任务窗格模块、Review 下5个子模块；Community 版支持6类AI provider（OpenAI/Anthropic/Gemini/Groq/Azure OpenAI/Ollama）；8个浏览器预览路由
+- **核心功能**：在已打开的 Word 文档中提供 Assistant、Review、Draft、Tools 四大模块：按 playbook 生成原生修订痕迹与批注、自然语言指令转红线、合同起草、美国判例与制定法检索、Bluebook 引注格式检查与判例存在性核验、对方修订对比与文档 QA。
+- **适用场景**：美国律所、企业法务与合同审查人员，需在 Word 内完成红线修订、起草与引注核验的执业人员
+- **知识 / 数据来源**：Vaquill AI 美国法律与判例语料、美国制定法、CourtListener、用户 matter files、playbook/条款库及当前打开的 Word 文档
+- **外部依赖**：Microsoft Word（WordApi 1.6+）与 Office.js；Hosted 版需 Vaquill 账户/订阅及 Supabase 配置；Community 版需自备 AI provider 密钥或本地 Ollama，可选 CourtListener token；HTTPS 与 sideload 安装
+- **底层模型**：Hosted 版由 Vaquill AI 后端托管（未披露具体模型）；Community 版由用户自选 OpenAI / Anthropic / Google Gemini / Groq / Azure OpenAI 或本地 Ollama
+- **输入 → 输出**：混合 → 法律文书
+- **接入方式**：桌面客户端
+- **许可证**：Apache-2.0
+- **Star / 最近更新**：88 / 2026-12-31
+- **项目入口**：<https://github.com/Vaquill-AI/ms-word-addin>
+
+> **风险提示**：未实际试用；Hosted 版需订阅且文档文本发往 Vaquill AI 后端，Community 版缺失法律语料检索、法规核验、good-law 信号与 PDF 附件解析，须自行配置模型密钥/CourtListener token 并注意凭证安全；Word 仅加载 HTTPS 插件且需 sideload；路线图非承诺；所有红线与法律研究输出须由执业律师复核，不构成法律意见。
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/Vaquill-AI/ms-word-addin>；项目 README：；<https://github.com/Vaquill-AI/ms-word-addin>
+
+</details>
+
+### 17. [Master Claude for Legal（法律团队 Skill 包）](https://github.com/sboghossian/master-claude-for-legal)
 
 - **登记序号**：17（登记表中的原始序号）
 - **开发主体**：HAQQ Legal AI
@@ -626,7 +658,7 @@ GitHub API：；<https://api.github.com/repos/sboghossian/master-claude-for-lega
 
 </details>
 
-### 17. [OpenAgreements（美国实务指南与协议模板库）](https://github.com/open-agreements/open-agreements)
+### 18. [OpenAgreements（美国实务指南与协议模板库）](https://github.com/open-agreements/open-agreements)
 
 - **登记序号**：12（登记表中的原始序号）
 - **开发主体**：OpenAgreements（开源社区/非营利）
@@ -653,7 +685,7 @@ GitHub API：；<https://api.github.com/repos/open-agreements/open-agreements>�
 
 </details>
 
-### 18. [LegalMCP（美国法律检索 MCP 服务）](https://github.com/Mahender22/legal-mcp)
+### 19. [LegalMCP（美国法律检索 MCP 服务）](https://github.com/Mahender22/legal-mcp)
 
 - **登记序号**：13（登记表中的原始序号）
 - **开发主体**：Mahender22（个人开发者）
@@ -680,7 +712,7 @@ GitHub API：；<https://api.github.com/repos/Mahender22/legal-mcp>；项目 REA
 
 </details>
 
-### 19. [LQ Skills（律师社区法律 Skill 集）](https://github.com/LegalQuants/lq-skills)
+### 20. [LQ Skills（律师社区法律 Skill 集）](https://github.com/LegalQuants/lq-skills)
 
 - **登记序号**：14（登记表中的原始序号）
 - **开发主体**：Legal Quants 社区（约100名律师贡献者）
@@ -707,7 +739,7 @@ GitHub API：；<https://api.github.com/repos/LegalQuants/lq-skills>；项目 RE
 
 </details>
 
-### 20. [DingDuff（美国法律研究连接器）](https://github.com/DingDuff/dingduff-public)
+### 21. [DingDuff（美国法律研究连接器）](https://github.com/DingDuff/dingduff-public)
 
 - **登记序号**：15（登记表中的原始序号）
 - **开发主体**：DingDuff（律师团队）
@@ -734,7 +766,7 @@ GitHub API：；<https://api.github.com/repos/DingDuff/dingduff-public>；项目
 
 </details>
 
-### 21. [LPM Skills（法律项目管理 Skill 插件）](https://github.com/legalopsconsulting/lpm-skills)
+### 22. [LPM Skills（法律项目管理 Skill 插件）](https://github.com/legalopsconsulting/lpm-skills)
 
 - **登记序号**：16（登记表中的原始序号）
 - **开发主体**：Legal Ops Consulting
@@ -761,7 +793,7 @@ GitHub API：；<https://api.github.com/repos/legalopsconsulting/lpm-skills>；�
 
 </details>
 
-### 22. [Skala Legal Skills（初创公司法律 Skill 集）](https://github.com/skala-io/skala-legal-skills)
+### 23. [Skala Legal Skills（初创公司法律 Skill 集）](https://github.com/skala-io/skala-legal-skills)
 
 - **登记序号**：20（登记表中的原始序号）
 - **开发主体**：Skala（律师团队）
@@ -788,7 +820,7 @@ GitHub API：；<https://api.github.com/repos/skala-io/skala-legal-skills>；项
 
 </details>
 
-### 23. [Legal Ed Agent Skills Hub（哈佛法律教育 Skill  Hub）](https://github.com/harvard-lil/lawskills-hub)
+### 24. [Legal Ed Agent Skills Hub（哈佛法律教育 Skill  Hub）](https://github.com/harvard-lil/lawskills-hub)
 
 - **登记序号**：18（登记表中的原始序号）
 - **开发主体**：Harvard Law School Library Innovation Lab
@@ -815,7 +847,7 @@ GitHub API：；<https://api.github.com/repos/harvard-lil/lawskills-hub>；项�
 
 </details>
 
-### 24. [Legal Research Skills（法律研究与引注核验）](https://github.com/danepps/legal-research-skills)
+### 25. [Legal Research Skills（法律研究与引注核验）](https://github.com/danepps/legal-research-skills)
 
 - **登记序号**：19（登记表中的原始序号）
 - **开发主体**：Daniel Epps（华盛顿大学法学院教授）
@@ -842,7 +874,7 @@ GitHub API：；<https://api.github.com/repos/danepps/legal-research-skills>；�
 
 </details>
 
-### 25. [Fontes（美国联邦与各州及全球法源实时检索 MCP 服务器）](https://github.com/ykarapazar/fontes)
+### 26. [Fontes（美国联邦与各州及全球法源实时检索 MCP 服务器）](https://github.com/ykarapazar/fontes)
 
 - **登记序号**：152（登记表中的原始序号）
 - **开发主体**：ykarapazar
@@ -869,7 +901,7 @@ GitHub API：；<https://api.github.com/repos/ykarapazar/fontes>；项目 README
 
 </details>
 
-### 26. [memoforge（法律研究备忘录生成）](https://github.com/gregmos/memoforge)
+### 27. [memoforge（法律研究备忘录生成）](https://github.com/gregmos/memoforge)
 
 - **登记序号**：21（登记表中的原始序号）
 - **开发主体**：gregmos（个人开发者）
@@ -896,7 +928,7 @@ GitHub API：；<https://api.github.com/repos/gregmos/memoforge>；项目 README
 
 </details>
 
-### 27. [HeyCounsel Skills Registry（律师社区 Skill 库）](https://github.com/bstevescherer/heycounsel-community)
+### 28. [HeyCounsel Skills Registry（律师社区 Skill 库）](https://github.com/bstevescherer/heycounsel-community)
 
 - **登记序号**：22（登记表中的原始序号）
 - **开发主体**：HeyCounsel（律师社区）
@@ -923,7 +955,7 @@ GitHub API：；<https://api.github.com/repos/bstevescherer/heycounsel-community
 
 </details>
 
-### 28. [Harvey-labs Skills（Parthenon 法律 Agent 任务级 Skills）](https://github.com/TapnTell-AI/awesome-legal-aiagent-skills)
+### 29. [Harvey-labs Skills（Parthenon 法律 Agent 任务级 Skills）](https://github.com/TapnTell-AI/awesome-legal-aiagent-skills)
 
 - **登记序号**：70（登记表中的原始序号）
 - **开发主体**：TapnTell-AI / Harvey LAB（组织）
@@ -950,7 +982,7 @@ GitHub API：；<https://api.github.com/repos/TapnTell-AI/awesome-legal-aiagent-
 
 </details>
 
-### 29. [Federal Contracting MCPs（美国联邦政府采购与采购法规 MCP 工具集）](https://github.com/1102tools-dev/federal-contracting-mcps)
+### 30. [Federal Contracting MCPs（美国联邦政府采购与采购法规 MCP 工具集）](https://github.com/1102tools-dev/federal-contracting-mcps)
 
 - **登记序号**：158（登记表中的原始序号）
 - **开发主体**：1102tools-dev
@@ -977,7 +1009,7 @@ GitHub API：；<https://api.github.com/repos/1102tools-dev/federal-contracting-
 
 </details>
 
-### 30. [us-legal-mcp（美国法律资料 MCP 连接器）](https://github.com/JamesANZ/us-legal-mcp)
+### 31. [us-legal-mcp（美国法律资料 MCP 连接器）](https://github.com/JamesANZ/us-legal-mcp)
 
 - **登记序号**：9（登记表中的原始序号）
 - **开发主体**：JamesANZ（个人开发者）
@@ -1004,7 +1036,7 @@ GitHub API：；<https://api.github.com/repos/1102tools-dev/federal-contracting-
 
 </details>
 
-### 31. [Deslop（平实英语法律写作 Skill）](https://github.com/fayerman-source/deslop)
+### 32. [Deslop（平实英语法律写作 Skill）](https://github.com/fayerman-source/deslop)
 
 - **登记序号**：6（登记表中的原始序号）
 - **开发主体**：fayerman-source（个人开发者）
@@ -1031,7 +1063,7 @@ GitHub API：；<https://api.github.com/repos/1102tools-dev/federal-contracting-
 
 </details>
 
-### 32. [PermitAI NEPA MCP Toolkit（美国联邦环境审查与许可研究 MCP 工具集）](https://github.com/pnnl/nepa-mcp)
+### 33. [PermitAI NEPA MCP Toolkit（美国联邦环境审查与许可研究 MCP 工具集）](https://github.com/pnnl/nepa-mcp)
 
 - **登记序号**：159（登记表中的原始序号）
 - **开发主体**：Pacific Northwest National Laboratory（PNNL）
@@ -1058,7 +1090,7 @@ GitHub API：；<https://api.github.com/repos/pnnl/nepa-mcp>；项目 README：�
 
 </details>
 
-### 33. [Patent Skills（美国专利实务 22 项 Agent Skills）](https://github.com/Obviously-Not/patent-skills)
+### 34. [Patent Skills（美国专利实务 22 项 Agent Skills）](https://github.com/Obviously-Not/patent-skills)
 
 - **登记序号**：99（登记表中的原始序号）
 - **开发主体**：Obviously Not（obviouslynot.ai）
@@ -1085,7 +1117,7 @@ GitHub API：；<https://api.github.com/repos/Obviously-Not/patent-skills>；项
 
 </details>
 
-### 34. [fwskillsshare（含 HIPAA/CMMC 合规映射的网络安全 Agent Skills）](https://github.com/mechubsec/fwskillsshare)
+### 35. [fwskillsshare（含 HIPAA/CMMC 合规映射的网络安全 Agent Skills）](https://github.com/mechubsec/fwskillsshare)
 
 - **登记序号**：153（登记表中的原始序号）
 - **开发主体**：mechubsec
@@ -1112,7 +1144,7 @@ GitHub API：；<https://api.github.com/repos/mechubsec/fwskillsshare>；项目 
 
 </details>
 
-### 35. [SEC EDGAR MCP Server（美国证券交易委员会披露文件检索 MCP 服务器）](https://github.com/cyanheads/secedgar-mcp-server)
+### 36. [SEC EDGAR MCP Server（美国证券交易委员会披露文件检索 MCP 服务器）](https://github.com/cyanheads/secedgar-mcp-server)
 
 - **登记序号**：163（登记表中的原始序号）
 - **开发主体**：cyanheads（Casey J. Hand）
@@ -1139,7 +1171,7 @@ GitHub API：；<https://api.github.com/repos/cyanheads/secedgar-mcp-server>；�
 
 </details>
 
-### 36. [Vaquill AI US Law MCP（美国法 MCP 服务）](https://github.com/Vaquill-AI/vaquill-mcp)
+### 37. [Vaquill AI US Law MCP（美国法 MCP 服务）](https://github.com/Vaquill-AI/vaquill-mcp)
 
 - **登记序号**：23（登记表中的原始序号）
 - **开发主体**：Vaquill AI（法律数据实验室）
@@ -1166,7 +1198,7 @@ GitHub API：；<https://api.github.com/repos/Vaquill-AI/vaquill-mcp>；项目 R
 
 </details>
 
-### 37. [Themis Skills（民事诉状起草 Skill 栈）](https://github.com/Themis-Legal-Framework/themis-skills)
+### 38. [Themis Skills（民事诉状起草 Skill 栈）](https://github.com/Themis-Legal-Framework/themis-skills)
 
 - **登记序号**：26（登记表中的原始序号）
 - **开发主体**：Themis Legal Framework
@@ -1193,7 +1225,7 @@ GitHub API：；<https://api.github.com/repos/Themis-Legal-Framework/themis-skil
 
 </details>
 
-### 38. [GLAW（开源虚拟律所 Agent Skills）](https://github.com/rikitrader/glaw)
+### 39. [GLAW（开源虚拟律所 Agent Skills）](https://github.com/rikitrader/glaw)
 
 - **登记序号**：71（登记表中的原始序号）
 - **开发主体**：rikitrader（个人开发者）
@@ -1220,7 +1252,7 @@ GitHub API：；<https://api.github.com/repos/rikitrader/glaw>；项目 README�
 
 </details>
 
-### 39. [oh-my-hermes-for-legal-researcher（美国法律检索 Skill）](https://github.com/charliehotel/oh-my-hermes-for-legal-researcher)
+### 40. [oh-my-hermes-for-legal-researcher（美国法律检索 Skill）](https://github.com/charliehotel/oh-my-hermes-for-legal-researcher)
 
 - **登记序号**：4（登记表中的原始序号）
 - **开发主体**：charliehotel（个人开发者）；检索方法论移植自 Anthropic claude-for-legal（Apache-2.0）
@@ -1247,7 +1279,7 @@ GitHub API：；<https://api.github.com/repos/rikitrader/glaw>；项目 README�
 
 </details>
 
-### 40. [HIPAA Guardian（HIPAA 合规扫描 Skill）](https://github.com/1Mangesh1/hipaa-guardian)
+### 41. [HIPAA Guardian（HIPAA 合规扫描 Skill）](https://github.com/1Mangesh1/hipaa-guardian)
 
 - **登记序号**：27（登记表中的原始序号）
 - **开发主体**：1Mangesh1（个人开发者）
@@ -1274,7 +1306,7 @@ GitHub API：；<https://api.github.com/repos/1Mangesh1/hipaa-guardian>；项目
 
 </details>
 
-### 41. [CourtListener MCP（美国判例检索与引注核验 MCP 服务器）](https://github.com/DefendTheDisabled/courtlistener-mcp)
+### 42. [CourtListener MCP（美国判例检索与引注核验 MCP 服务器）](https://github.com/DefendTheDisabled/courtlistener-mcp)
 
 - **登记序号**：72（登记表中的原始序号）
 - **开发主体**：DefendTheDisabled（组织）
@@ -1301,7 +1333,7 @@ GitHub API：；<https://api.github.com/repos/DefendTheDisabled/courtlistener-mc
 
 </details>
 
-### 42. [Security Skills（HIPAA/FDCPA/TCPA 合规安全审计 Skills）](https://github.com/rico2035/security-skills)
+### 43. [Security Skills（HIPAA/FDCPA/TCPA 合规安全审计 Skills）](https://github.com/rico2035/security-skills)
 
 - **登记序号**：81（登记表中的原始序号）
 - **开发主体**：Ric S Kolluri / Novatar.ai（个人开发者）
@@ -1328,7 +1360,7 @@ GitHub API：；<https://api.github.com/repos/rico2035/security-skills>；项目
 
 </details>
 
-### 43. [The Missing Link（网页案件识别与 CourtListener 跳转浏览器插件）](https://github.com/rlfordon/the-missing-link)
+### 44. [The Missing Link（网页案件识别与 CourtListener 跳转浏览器插件）](https://github.com/rlfordon/the-missing-link)
 
 - **登记序号**：73（登记表中的原始序号）
 - **开发主体**：Rebecca Fordon（rlfordon，个人开发者）
@@ -1355,7 +1387,7 @@ GitHub API：；<https://api.github.com/repos/rlfordon/the-missing-link>；项�
 
 </details>
 
-### 44. [Visa & Immigration Application Support（多法域签证移民申请分析 Skill）](https://github.com/dungnotnull/visa-immigration-application-support-agent-skill)
+### 45. [Visa & Immigration Application Support（多法域签证移民申请分析 Skill）](https://github.com/dungnotnull/visa-immigration-application-support-agent-skill)
 
 - **登记序号**：89（登记表中的原始序号）
 - **开发主体**：dungnotnull（个人开发者）
@@ -1382,7 +1414,7 @@ GitHub API：；<https://api.github.com/repos/dungnotnull/visa-immigration-appli
 
 </details>
 
-### 45. [Open Legal Compliance MCP（美国联邦/州法与多法域合规检索 MCP 服务器）](https://github.com/TCoder920/open-legal-compliance-mcp)
+### 46. [Open Legal Compliance MCP（美国联邦/州法与多法域合规检索 MCP 服务器）](https://github.com/TCoder920/open-legal-compliance-mcp)
 
 - **登记序号**：97（登记表中的原始序号）
 - **开发主体**：TCoder920（个人开发者）
@@ -1409,7 +1441,7 @@ GitHub API：；<https://api.github.com/repos/TCoder920/open-legal-compliance-mc
 
 </details>
 
-### 46. [Grimoire（金融/法律/咨询 Skill 库）](https://github.com/Xeebs/grimoire)
+### 47. [Grimoire（金融/法律/咨询 Skill 库）](https://github.com/Xeebs/grimoire)
 
 - **登记序号**：144（登记表中的原始序号）
 - **开发主体**：Xeebs
@@ -1436,7 +1468,7 @@ GitHub API：；<https://api.github.com/repos/Xeebs/grimoire>；项目 README：
 
 </details>
 
-### 47. [CourtListener Citations MCP（美国判例引注核验 MCP 服务器）](https://github.com/john-walkoe/courtlistener_citations_mcp)
+### 48. [CourtListener Citations MCP（美国判例引注核验 MCP 服务器）](https://github.com/john-walkoe/courtlistener_citations_mcp)
 
 - **登记序号**：95（登记表中的原始序号）
 - **开发主体**：john-walkoe（个人开发者）
@@ -1463,7 +1495,7 @@ GitHub API：；<https://api.github.com/repos/john-walkoe/courtlistener_citation
 
 </details>
 
-### 48. [CourtListener MCP Server（美国判例与 eCFR 联邦法规 MCP 服务器，Vaquill）](https://github.com/Vaquill-AI/courtlistener-mcp)
+### 49. [CourtListener MCP Server（美国判例与 eCFR 联邦法规 MCP 服务器，Vaquill）](https://github.com/Vaquill-AI/courtlistener-mcp)
 
 - **登记序号**：100（登记表中的原始序号）
 - **开发主体**：Vaquill（vaquill.ai）
@@ -1490,7 +1522,7 @@ GitHub API：；<https://api.github.com/repos/Vaquill-AI/courtlistener-mcp>；�
 
 </details>
 
-### 49. [Chronology（普通法系诉讼时间线构建与引注核验）](https://github.com/kevanwee/chronology)
+### 50. [Chronology（普通法系诉讼时间线构建与引注核验）](https://github.com/kevanwee/chronology)
 
 - **登记序号**：145（登记表中的原始序号）
 - **开发主体**：kevanwee
@@ -1517,7 +1549,7 @@ GitHub API：；<https://api.github.com/repos/kevanwee/chronology>；项目 READ
 
 </details>
 
-### 50. [Legal Scholarship Skills（法律学术写作 Skills）](https://github.com/kennethkhoocy/legal-scholarship-skills)
+### 51. [Legal Scholarship Skills（法律学术写作 Skills）](https://github.com/kennethkhoocy/legal-scholarship-skills)
 
 - **登记序号**：1（登记表中的原始序号）
 - **开发主体**：kennethkhoocy（个人开发者）
@@ -1544,7 +1576,7 @@ GitHub API：；<https://api.github.com/repos/kennethkhoocy/legal-scholarship-sk
 
 </details>
 
-### 51. [Bluebook Cite（Bluebook 21 版引注修复与核验）](https://github.com/delschlangen/bluebook-cite)
+### 52. [Bluebook Cite（Bluebook 21 版引注修复与核验）](https://github.com/delschlangen/bluebook-cite)
 
 - **登记序号**：74（登记表中的原始序号）
 - **开发主体**：delschlangen（个人开发者）
@@ -1571,7 +1603,7 @@ GitHub API：；<https://api.github.com/repos/delschlangen/bluebook-cite>；项�
 
 </details>
 
-### 52. [Compliance Agent Skills（美国合规审计 Agent Skills）](https://github.com/vaquarkhan/compliance-agent-skills)
+### 53. [Compliance Agent Skills（美国合规审计 Agent Skills）](https://github.com/vaquarkhan/compliance-agent-skills)
 
 - **登记序号**：75（登记表中的原始序号）
 - **开发主体**：vaquarkhan（个人开发者）
@@ -1598,7 +1630,7 @@ GitHub API：；<https://api.github.com/repos/vaquarkhan/compliance-agent-skills
 
 </details>
 
-### 53. [Personal Insurance Contract Review Advisor（美国个人保险合同审查 Skill）](https://github.com/dungnotnull/insurance-contract-review-advisor-agent-skill)
+### 54. [Personal Insurance Contract Review Advisor（美国个人保险合同审查 Skill）](https://github.com/dungnotnull/insurance-contract-review-advisor-agent-skill)
 
 - **登记序号**：90（登记表中的原始序号）
 - **开发主体**：dungnotnull（个人开发者）
@@ -1625,7 +1657,7 @@ GitHub API：；<https://api.github.com/repos/dungnotnull/insurance-contract-rev
 
 </details>
 
-### 54. [CourtListener MCP Server（美国判例与联邦法院记录 MCP 服务器，cyanheads）](https://github.com/cyanheads/courtlistener-mcp-server)
+### 55. [CourtListener MCP Server（美国判例与联邦法院记录 MCP 服务器，cyanheads）](https://github.com/cyanheads/courtlistener-mcp-server)
 
 - **登记序号**：96（登记表中的原始序号）
 - **开发主体**：cyanheads（个人开发者）
@@ -1652,7 +1684,7 @@ GitHub API：；<https://api.github.com/repos/cyanheads/courtlistener-mcp-server
 
 </details>
 
-### 55. [Estate Planning Legal MCPs（美国遗产规划律所业务系统 MCP 连接器）](https://github.com/redwoodmeridian/ep-legal-mcps)
+### 56. [Estate Planning Legal MCPs（美国遗产规划律所业务系统 MCP 连接器）](https://github.com/redwoodmeridian/ep-legal-mcps)
 
 - **登记序号**：98（登记表中的原始序号）
 - **开发主体**：Irfad Imtiaz / My Legal Academy（Redwood Meridian）
@@ -1679,7 +1711,7 @@ GitHub API：；<https://api.github.com/repos/redwoodmeridian/ep-legal-mcps>；�
 
 </details>
 
-### 56. [Arthur Legal MCP（美国联邦法律检索）](https://github.com/beerbottle90/arthurlegal-mcp)
+### 57. [Arthur Legal MCP（美国联邦法律检索）](https://github.com/beerbottle90/arthurlegal-mcp)
 
 - **登记序号**：129（登记表中的原始序号）
 - **开发主体**：beerbottle90
@@ -1706,7 +1738,7 @@ GitHub API：；<https://api.github.com/repos/beerbottle90/arthurlegal-mcp>；�
 
 </details>
 
-### 57. [Wisconsin Legal AI Skills（威斯康星州法院文书 AI Skills）](https://github.com/williamhorschak-dev/wisconsin-legal-ai-skills)
+### 58. [Wisconsin Legal AI Skills（威斯康星州法院文书 AI Skills）](https://github.com/williamhorschak-dev/wisconsin-legal-ai-skills)
 
 - **登记序号**：54（登记表中的原始序号）
 - **开发主体**：William Horschak（个人开发者，非执业律师）
@@ -1733,7 +1765,7 @@ GitHub API：；<https://api.github.com/repos/williamhorschak-dev/wisconsin-lega
 
 </details>
 
-### 58. [Legal Research（跨法域引注核验法律研究 Skill）](https://github.com/Flosters/legal-research)
+### 59. [Legal Research（跨法域引注核验法律研究 Skill）](https://github.com/Flosters/legal-research)
 
 - **登记序号**：83（登记表中的原始序号）
 - **开发主体**：Flosters（个人开发者）
@@ -1760,7 +1792,7 @@ GitHub API：；<https://api.github.com/repos/Flosters/legal-research>；项目 
 
 </details>
 
-### 59. [Law Firm Skills by Sam Mollaei（美国律所运营 Agent Skills 套件）](https://github.com/sammollaei/law-firm-skills)
+### 60. [Law Firm Skills by Sam Mollaei（美国律所运营 Agent Skills 套件）](https://github.com/sammollaei/law-firm-skills)
 
 - **登记序号**：154（登记表中的原始序号）
 - **开发主体**：Sam Mollaei
@@ -1787,7 +1819,7 @@ GitHub API：；<https://api.github.com/repos/sammollaei/law-firm-skills>；项�
 
 </details>
 
-### 60. [Attorney-Workflow Agent Skills Library（律师维护的美国法工作流 Agent Skills 库）](https://github.com/amanuelmamo7/Skills)
+### 61. [Attorney-Workflow Agent Skills Library（律师维护的美国法工作流 Agent Skills 库）](https://github.com/amanuelmamo7/Skills)
 
 - **登记序号**：169（登记表中的原始序号）
 - **开发主体**：amanuelmamo7
@@ -1814,7 +1846,7 @@ GitHub API：；<https://api.github.com/repos/amanuelmamo7/Skills>；项目 READ
 
 </details>
 
-### 61. [Law Citation Checker（法律引注核验 Skill）](https://github.com/aaronbrynildson/law-citation-skill)
+### 62. [Law Citation Checker（法律引注核验 Skill）](https://github.com/aaronbrynildson/law-citation-skill)
 
 - **登记序号**：28（登记表中的原始序号）
 - **开发主体**：aaronbrynildson（个人开发者）
@@ -1841,7 +1873,7 @@ GitHub API：；<https://api.github.com/repos/aaronbrynildson/law-citation-skill
 
 </details>
 
-### 62. [Legal AI Toolkit（民事诉讼工具箱）](https://github.com/romeo-valois/legal-ai-toolkit)
+### 63. [Legal AI Toolkit（民事诉讼工具箱）](https://github.com/romeo-valois/legal-ai-toolkit)
 
 - **登记序号**：29（登记表中的原始序号）
 - **开发主体**：romeo-valois（执业律师）
@@ -1868,7 +1900,7 @@ GitHub API：；<https://api.github.com/repos/romeo-valois/legal-ai-toolkit>；�
 
 </details>
 
-### 63. [Triage District Court Rulings（联邦地区法院裁判分流）](https://github.com/rlfordon/triage-district-court-rulings)
+### 64. [Triage District Court Rulings（联邦地区法院裁判分流）](https://github.com/rlfordon/triage-district-court-rulings)
 
 - **登记序号**：30（登记表中的原始序号）
 - **开发主体**：rlfordon（个人开发者）
@@ -1895,7 +1927,7 @@ GitHub API：；<https://api.github.com/repos/rlfordon/triage-district-court-rul
 
 </details>
 
-### 64. [Harvey（AI 律所 Skill）](https://github.com/ma-serra/harvey)
+### 65. [Harvey（AI 律所 Skill）](https://github.com/ma-serra/harvey)
 
 - **登记序号**：52（登记表中的原始序号）
 - **开发主体**：ma-serra（个人开发者）
@@ -1922,7 +1954,7 @@ GitHub API：；<https://api.github.com/repos/ma-serra/harvey>；项目 README�
 
 </details>
 
-### 65. [Midpage Litigation Skills（Codex 诉讼交付 Skills）](https://github.com/midpage-ai/litigation-skills)
+### 66. [Midpage Litigation Skills（Codex 诉讼交付 Skills）](https://github.com/midpage-ai/litigation-skills)
 
 - **登记序号**：76（登记表中的原始序号）
 - **开发主体**：Midpage（midpage-ai，组织）
@@ -1949,7 +1981,7 @@ GitHub API：；<https://api.github.com/repos/midpage-ai/litigation-skills>；�
 
 </details>
 
-### 66. [Bluebookify（上下文感知 Bluebook 引注格式化库）](https://github.com/hangingahaw/bluebookify)
+### 67. [Bluebookify（上下文感知 Bluebook 引注格式化库）](https://github.com/hangingahaw/bluebookify)
 
 - **登记序号**：77（登记表中的原始序号）
 - **开发主体**：hangingahaw（个人开发者）
@@ -1976,7 +2008,7 @@ GitHub API：；<https://api.github.com/repos/hangingahaw/bluebookify>；项目 
 
 </details>
 
-### 67. [OpenCite（自托管美国判例引注核验与引注图谱）](https://github.com/bhubbard/opencite)
+### 68. [OpenCite（自托管美国判例引注核验与引注图谱）](https://github.com/bhubbard/opencite)
 
 - **登记序号**：78（登记表中的原始序号）
 - **开发主体**：bhubbard（个人开发者）
@@ -2003,7 +2035,7 @@ GitHub API：；<https://api.github.com/repos/bhubbard/opencite>；项目 README
 
 </details>
 
-### 68. [Agentic-Law-Firm（虚拟律所式多法域 Agent 编排框架，含美国法）](https://github.com/huodebing-alt/Agentic-Law-Firm)
+### 69. [Agentic-Law-Firm（虚拟律所式多法域 Agent 编排框架，含美国法）](https://github.com/huodebing-alt/Agentic-Law-Firm)
 
 - **登记序号**：92（登记表中的原始序号）
 - **开发主体**：huodebing-alt（个人开发者）
@@ -2030,7 +2062,7 @@ GitHub API：；<https://api.github.com/repos/huodebing-alt/Agentic-Law-Firm>；
 
 </details>
 
-### 69. [Medical Chart Review Skill（美国医疗病历与 HIPAA 合规 7 项 Agent Skills）](https://github.com/Yar177/medical-chart-review-skill)
+### 70. [Medical Chart Review Skill（美国医疗病历与 HIPAA 合规 7 项 Agent Skills）](https://github.com/Yar177/medical-chart-review-skill)
 
 - **登记序号**：112（登记表中的原始序号）
 - **开发主体**：Yar177（个人开发者）
@@ -2057,7 +2089,7 @@ GitHub API：；<https://api.github.com/repos/Yar177/medical-chart-review-skill>
 
 </details>
 
-### 70. [Federal Regulations MCP Server（美国联邦法规与规章制定 MCP 服务器）](https://github.com/cyanheads/federal-regulations-mcp-server)
+### 71. [Federal Regulations MCP Server（美国联邦法规与规章制定 MCP 服务器）](https://github.com/cyanheads/federal-regulations-mcp-server)
 
 - **登记序号**：160（登记表中的原始序号）
 - **开发主体**：cyanheads（Casey J. Hand）
@@ -2084,7 +2116,7 @@ GitHub API：；<https://api.github.com/repos/cyanheads/federal-regulations-mcp-
 
 </details>
 
-### 71. [AI Governance Chain（美国联邦与州 AI 治理法规图谱 Agent Skills/MCP）](https://github.com/mathieugouanou/aigovernancechain)
+### 72. [AI Governance Chain（美国联邦与州 AI 治理法规图谱 Agent Skills/MCP）](https://github.com/mathieugouanou/aigovernancechain)
 
 - **登记序号**：177（登记表中的原始序号）
 - **开发主体**：Mathieu K. Gouanou
@@ -2111,7 +2143,7 @@ GitHub API：；<https://api.github.com/repos/mathieugouanou/aigovernancechain>�
 
 </details>
 
-### 72. [Litigation Writing（诉讼文书写作 Skill）](https://github.com/3orionkings/litigation-writing)
+### 73. [Litigation Writing（诉讼文书写作 Skill）](https://github.com/3orionkings/litigation-writing)
 
 - **登记序号**：31（登记表中的原始序号）
 - **开发主体**：3orionkings（个人开发者）
@@ -2138,7 +2170,7 @@ GitHub API：；<https://api.github.com/repos/3orionkings/litigation-writing>；
 
 </details>
 
-### 73. [Legal Writing Assessment Skill（法律写作评估）](https://github.com/sethchandler/legal-writing-assessment-skill)
+### 74. [Legal Writing Assessment Skill（法律写作评估）](https://github.com/sethchandler/legal-writing-assessment-skill)
 
 - **登记序号**：32（登记表中的原始序号）
 - **开发主体**：sethchandler（个人开发者）
@@ -2165,7 +2197,7 @@ GitHub API：；<https://api.github.com/repos/sethchandler/legal-writing-assessm
 
 </details>
 
-### 74. [Priorbit（美国专利商标 IP 数据库 Skill）](https://github.com/Lawless-Inc/priorbit)
+### 75. [Priorbit（美国专利商标 IP 数据库 Skill）](https://github.com/Lawless-Inc/priorbit)
 
 - **登记序号**：33（登记表中的原始序号）
 - **开发主体**：Lawless Inc.
@@ -2192,7 +2224,7 @@ GitHub API：；<https://api.github.com/repos/Lawless-Inc/priorbit>；项目 REA
 
 </details>
 
-### 75. [OpenClaw Legal Skills（法律分析 Skill 集）](https://github.com/duraninci/openclaw-legal-skills)
+### 76. [OpenClaw Legal Skills（法律分析 Skill 集）](https://github.com/duraninci/openclaw-legal-skills)
 
 - **登记序号**：51（登记表中的原始序号）
 - **开发主体**：duraninci（个人开发者）
@@ -2219,7 +2251,7 @@ GitHub API：；<https://api.github.com/repos/duraninci/openclaw-legal-skills>�
 
 </details>
 
-### 76. [AI Legal Team（中型律所法律 Skill 集）](https://github.com/hartmut-ux/ai-legal-team-en)
+### 77. [AI Legal Team（中型律所法律 Skill 集）](https://github.com/hartmut-ux/ai-legal-team-en)
 
 - **登记序号**：53（登记表中的原始序号）
 - **开发主体**：hartmut-ux（个人开发者）
@@ -2246,7 +2278,7 @@ GitHub API：；<https://api.github.com/repos/hartmut-ux/ai-legal-team-en>；项
 
 </details>
 
-### 77. [US ELI MCP（美国法律法规与判例检索 MCP 服务器）](https://github.com/matematicsolutions/us-eli-mcp)
+### 78. [US ELI MCP（美国法律法规与判例检索 MCP 服务器）](https://github.com/matematicsolutions/us-eli-mcp)
 
 - **登记序号**：62（登记表中的原始序号）
 - **开发主体**：Matematics Solutions（组织开发者）
@@ -2273,7 +2305,7 @@ GitHub API：；<https://api.github.com/repos/matematicsolutions/us-eli-mcp>；�
 
 </details>
 
-### 78. [Legal Toolkit from Andrea（美国诉讼 Skills 工具包）](https://github.com/andreareed2007/legal-toolkit-from-andrea)
+### 79. [Legal Toolkit from Andrea（美国诉讼 Skills 工具包）](https://github.com/andreareed2007/legal-toolkit-from-andrea)
 
 - **登记序号**：67（登记表中的原始序号）
 - **开发主体**：Andrea Reed（执业律师，个人开发者）
@@ -2300,7 +2332,7 @@ GitHub API：；<https://api.github.com/repos/andreareed2007/legal-toolkit-from-
 
 </details>
 
-### 79. [Compliance Copilot（GDPR/HIPAA/CCPA 合规 Skills 与源码扫描）](https://github.com/ESR-style/compliance-copilot)
+### 80. [Compliance Copilot（GDPR/HIPAA/CCPA 合规 Skills 与源码扫描）](https://github.com/ESR-style/compliance-copilot)
 
 - **登记序号**：84（登记表中的原始序号）
 - **开发主体**：ESR-style（个人开发者）
@@ -2327,7 +2359,7 @@ GitHub API：；<https://api.github.com/repos/ESR-style/compliance-copilot>；�
 
 </details>
 
-### 80. [CourtListener MCP（Free Law Project 官方判例检索 MCP 服务器）](https://github.com/freelawproject/courtlistener-mcp)
+### 81. [CourtListener MCP（Free Law Project 官方判例检索 MCP 服务器）](https://github.com/freelawproject/courtlistener-mcp)
 
 - **登记序号**：85（登记表中的原始序号）
 - **开发主体**：Free Law Project（非营利组织，CourtListener 运营方）
@@ -2354,7 +2386,7 @@ GitHub API：；<https://api.github.com/repos/freelawproject/courtlistener-mcp>�
 
 </details>
 
-### 81. [LegalEngineers Skills（美国律所创新与技术合规 10 项 Skills）](https://github.com/Villan2322/legalengineers-skills)
+### 82. [LegalEngineers Skills（美国律所创新与技术合规 10 项 Skills）](https://github.com/Villan2322/legalengineers-skills)
 
 - **登记序号**：87（登记表中的原始序号）
 - **开发主体**：LegalEngineers.ai（法律工程咨询机构）
@@ -2381,7 +2413,7 @@ GitHub API：；<https://api.github.com/repos/Villan2322/legalengineers-skills>�
 
 </details>
 
-### 82. [Claude Law（法律 AI 核验与工作流 Skills 库）](https://github.com/ahussnain58k-droid/Claude-Law-Legal-AI-Verification-Workflow-Skills)
+### 83. [Claude Law（法律 AI 核验与工作流 Skills 库）](https://github.com/ahussnain58k-droid/Claude-Law-Legal-AI-Verification-Workflow-Skills)
 
 - **登记序号**：91（登记表中的原始序号）
 - **开发主体**：ahussnain58k-droid（个人开发者）
@@ -2408,7 +2440,7 @@ GitHub API：；<https://api.github.com/repos/ahussnain58k-droid/Claude-Law-Lega
 
 </details>
 
-### 83. [HIPAA Audit Skill（美国 HIPAA 合规差距评估 Skill）](https://github.com/Global-Software-Consulting/hipaa-audit-skill)
+### 84. [HIPAA Audit Skill（美国 HIPAA 合规差距评估 Skill）](https://github.com/Global-Software-Consulting/hipaa-audit-skill)
 
 - **登记序号**：94（登记表中的原始序号）
 - **开发主体**：Global Software Consulting（组织）
@@ -2435,7 +2467,7 @@ GitHub API：；<https://api.github.com/repos/Global-Software-Consulting/hipaa-a
 
 </details>
 
-### 84. [Fintech Doctor（美国金融科技监管合规源码扫描 Skill）](https://github.com/DanielLambo/fintech-doctor-skill)
+### 85. [Fintech Doctor（美国金融科技监管合规源码扫描 Skill）](https://github.com/DanielLambo/fintech-doctor-skill)
 
 - **登记序号**：106（登记表中的原始序号）
 - **开发主体**：Daniel Lambo / Blaze Group
@@ -2462,7 +2494,7 @@ GitHub API：；<https://api.github.com/repos/DanielLambo/fintech-doctor-skill>�
 
 </details>
 
-### 85. [Open Legal MCP（俄克拉荷马州公开记录法与引注核验离线 MCP 服务器）](https://github.com/ParaProServices/open-legal-mcp)
+### 86. [Open Legal MCP（俄克拉荷马州公开记录法与引注核验离线 MCP 服务器）](https://github.com/ParaProServices/open-legal-mcp)
 
 - **登记序号**：114（登记表中的原始序号）
 - **开发主体**：ParaProServices（组织）
@@ -2489,7 +2521,7 @@ GitHub API：；<https://api.github.com/repos/ParaProServices/open-legal-mcp>；
 
 </details>
 
-### 86. [Legal Research Skill（跨法域判例法规与 OFAC 制裁筛查 Skill）](https://github.com/zavora-ai/skill-legal-research)
+### 87. [Legal Research Skill（跨法域判例法规与 OFAC 制裁筛查 Skill）](https://github.com/zavora-ai/skill-legal-research)
 
 - **登记序号**：119（登记表中的原始序号）
 - **开发主体**：Zavora AI（James Karanja Maina）
@@ -2516,7 +2548,7 @@ GitHub API：；<https://api.github.com/repos/zavora-ai/skill-legal-research>；
 
 </details>
 
-### 87. [Alice Lex（多法域法律检索、引注核验与虚拟律所 Agent Skills）](https://github.com/YociLam/alice-lex)
+### 88. [Alice Lex（多法域法律检索、引注核验与虚拟律所 Agent Skills）](https://github.com/YociLam/alice-lex)
 
 - **登记序号**：120（登记表中的原始序号）
 - **开发主体**：YociLam（个人开发者）
@@ -2543,7 +2575,7 @@ GitHub API：；<https://api.github.com/repos/YociLam/alice-lex>；项目 README
 
 </details>
 
-### 88. [Cite Placement（法律引注放置与格式转换）](https://github.com/kennethkhoocy/cite-placement)
+### 89. [Cite Placement（法律引注放置与格式转换）](https://github.com/kennethkhoocy/cite-placement)
 
 - **登记序号**：123（登记表中的原始序号）
 - **开发主体**：Kenneth Khoo
@@ -2570,7 +2602,7 @@ GitHub API：；<https://api.github.com/repos/kennethkhoocy/cite-placement>；�
 
 </details>
 
-### 89. [Ivo（美国州法与商业法 Skill 套件）](https://github.com/Students-of-Local/ivo)
+### 90. [Ivo（美国州法与商业法 Skill 套件）](https://github.com/Students-of-Local/ivo)
 
 - **登记序号**：134（登记表中的原始序号）
 - **开发主体**：Students of Local
@@ -2597,7 +2629,7 @@ GitHub API：；<https://api.github.com/repos/Students-of-Local/ivo>；项目 RE
 
 </details>
 
-### 90. [Public Records MCP（美国公共记录与法院数据检索）](https://github.com/hunnerchristian4-rgb/public-records-mcp)
+### 91. [Public Records MCP（美国公共记录与法院数据检索）](https://github.com/hunnerchristian4-rgb/public-records-mcp)
 
 - **登记序号**：140（登记表中的原始序号）
 - **开发主体**：Hunter Christian Smith
@@ -2624,7 +2656,7 @@ GitHub API：；<https://api.github.com/repos/hunnerchristian4-rgb/public-record
 
 </details>
 
-### 91. [Dental Social Media Skills（牙科营销 HIPAA/ADA 合规审查）](https://github.com/sergebulaev/dental-social-media-skills)
+### 92. [Dental Social Media Skills（牙科营销 HIPAA/ADA 合规审查）](https://github.com/sergebulaev/dental-social-media-skills)
 
 - **登记序号**：143（登记表中的原始序号）
 - **开发主体**：Serge Bulaev（Publora）
@@ -2651,7 +2683,7 @@ GitHub API：；<https://api.github.com/repos/sergebulaev/dental-social-media-sk
 
 </details>
 
-### 92. [Lex Machina Pro Skills（美国州与联邦 AI/网络法合规 Agent Skills 套件）](https://github.com/a-vip/lex-machina-skills)
+### 93. [Lex Machina Pro Skills（美国州与联邦 AI/网络法合规 Agent Skills 套件）](https://github.com/a-vip/lex-machina-skills)
 
 - **登记序号**：147（登记表中的原始序号）
 - **开发主体**：a-vip
@@ -2678,7 +2710,7 @@ GitHub API：；<https://api.github.com/repos/a-vip/lex-machina-skills>；项目
 
 </details>
 
-### 93. [LegalServer MCP（美国法律援助案件管理系统只读 MCP 服务器）](https://github.com/MarylandLegalAid/legalserver-mcp)
+### 94. [LegalServer MCP（美国法律援助案件管理系统只读 MCP 服务器）](https://github.com/MarylandLegalAid/legalserver-mcp)
 
 - **登记序号**：148（登记表中的原始序号）
 - **开发主体**：Maryland Legal Aid（马里兰法律援助署）
@@ -2705,7 +2737,7 @@ GitHub API：；<https://api.github.com/repos/MarylandLegalAid/legalserver-mcp>�
 
 </details>
 
-### 94. [Privacy, Consumer & AI Law Agent Skill（美欧隐私、消费者与 AI 法合规技能）](https://github.com/asulaj/privacy-consumer-law)
+### 95. [Privacy, Consumer & AI Law Agent Skill（美欧隐私、消费者与 AI 法合规技能）](https://github.com/asulaj/privacy-consumer-law)
 
 - **登记序号**：171（登记表中的原始序号）
 - **开发主体**：asulaj
@@ -2732,7 +2764,7 @@ GitHub API：；<https://api.github.com/repos/asulaj/privacy-consumer-law>；项
 
 </details>
 
-### 95. [Eagle: US law as code（美国法形式化计算引擎与 MCP/Claude Skill）](https://github.com/naturalintell/eagle)
+### 96. [Eagle: US law as code（美国法形式化计算引擎与 MCP/Claude Skill）](https://github.com/naturalintell/eagle)
 
 - **登记序号**：173（登记表中的原始序号）
 - **开发主体**：Natural Intelligence
@@ -2759,7 +2791,7 @@ GitHub API：；<https://api.github.com/repos/naturalintell/eagle>；项目 READ
 
 </details>
 
-### 96. [Import Compliance Assistant（美国电商进口合规 AI 助手与 MCP 工具）](https://github.com/HarveyGH/import-compliance-assistant)
+### 97. [Import Compliance Assistant（美国电商进口合规 AI 助手与 MCP 工具）](https://github.com/HarveyGH/import-compliance-assistant)
 
 - **登记序号**：176（登记表中的原始序号）
 - **开发主体**：Harvey Chen（HarveyGH）
@@ -2786,7 +2818,7 @@ GitHub API：；<https://api.github.com/repos/HarveyGH/import-compliance-assista
 
 </details>
 
-### 97. [HIPAA Compliance MasterScan（美国数字健康软件合规门禁）](https://github.com/mikenguyendev/hipaa-compliance-masterscan)
+### 98. [HIPAA Compliance MasterScan（美国数字健康软件合规门禁）](https://github.com/mikenguyendev/hipaa-compliance-masterscan)
 
 - **登记序号**：5（登记表中的原始序号）
 - **开发主体**：mikenguyendev（个人开发者）
@@ -2813,7 +2845,7 @@ GitHub API：；<https://api.github.com/repos/HarveyGH/import-compliance-assista
 
 </details>
 
-### 98. [legal-research-courtlistener（德州法律检索 Claude 插件）](https://github.com/Verret-Law-PLLC/legal-research-courtlistener)
+### 99. [legal-research-courtlistener（德州法律检索 Claude 插件）](https://github.com/Verret-Law-PLLC/legal-research-courtlistener)
 
 - **登记序号**：7（登记表中的原始序号）
 - **开发主体**：Verret Law PLLC（美国德克萨斯州律师事务所）
@@ -2840,7 +2872,7 @@ GitHub API：；<https://api.github.com/repos/HarveyGH/import-compliance-assista
 
 </details>
 
-### 99. [legal-audit-us（美国网站合规审计 Skill）](https://github.com/legal-scanner/legal-audit-us)
+### 100. [legal-audit-us（美国网站合规审计 Skill）](https://github.com/legal-scanner/legal-audit-us)
 
 - **登记序号**：34（登记表中的原始序号）
 - **开发主体**：legal-scanner（个人开发者）
@@ -2867,7 +2899,7 @@ GitHub API：；<https://api.github.com/repos/legal-scanner/legal-audit-us>；�
 
 </details>
 
-### 100. [bluebook-citer（Bluebook 引注格式化）](https://github.com/kvngnsn/bluebook-citer)
+### 101. [bluebook-citer（Bluebook 引注格式化）](https://github.com/kvngnsn/bluebook-citer)
 
 - **登记序号**：35（登记表中的原始序号）
 - **开发主体**：kvngnsn（个人开发者）
@@ -2894,7 +2926,7 @@ GitHub API：；<https://api.github.com/repos/kvngnsn/bluebook-citer>；项目 R
 
 </details>
 
-### 101. [legal-pdf-triage（法律 PDF 索引与截取）](https://github.com/legal-skill-lab/legal-pdf-triage)
+### 102. [legal-pdf-triage（法律 PDF 索引与截取）](https://github.com/legal-skill-lab/legal-pdf-triage)
 
 - **登记序号**：36（登记表中的原始序号）
 - **开发主体**：legal-skill-lab
@@ -2921,7 +2953,7 @@ GitHub API：；<https://api.github.com/repos/legal-skill-lab/legal-pdf-triage>�
 
 </details>
 
-### 102. [Litigation Skills（诉讼 Skills 合集）](https://github.com/jeffnewberry/litigation-skills)
+### 103. [Litigation Skills（诉讼 Skills 合集）](https://github.com/jeffnewberry/litigation-skills)
 
 - **登记序号**：37（登记表中的原始序号）
 - **开发主体**：jeffnewberry（个人开发者）
@@ -2948,7 +2980,7 @@ GitHub API：；<https://api.github.com/repos/jeffnewberry/litigation-skills>；
 
 </details>
 
-### 103. [ESI Protocol Generator（电子开示协议生成）](https://github.com/veronica-builds/esi-protocol-generator)
+### 104. [ESI Protocol Generator（电子开示协议生成）](https://github.com/veronica-builds/esi-protocol-generator)
 
 - **登记序号**：38（登记表中的原始序号）
 - **开发主体**：veronica-builds（个人开发者）
@@ -2975,7 +3007,7 @@ GitHub API：；<https://api.github.com/repos/veronica-builds/esi-protocol-gener
 
 </details>
 
-### 104. [Personal Injury AI Skills（人身伤害律师 Skill 集）](https://github.com/AKGardnerLaw/personal-injury-ai-skills)
+### 105. [Personal Injury AI Skills（人身伤害律师 Skill 集）](https://github.com/AKGardnerLaw/personal-injury-ai-skills)
 
 - **登记序号**：39（登记表中的原始序号）
 - **开发主体**：AK Gardner Law（律所）
@@ -3002,7 +3034,7 @@ GitHub API：；<https://api.github.com/repos/AKGardnerLaw/personal-injury-ai-sk
 
 </details>
 
-### 105. [NY Family Law AI Prompts（纽约家事法提示与 Skill）](https://github.com/sethschraier-sketch/ny-family-law-ai-prompts)
+### 106. [NY Family Law AI Prompts（纽约家事法提示与 Skill）](https://github.com/sethschraier-sketch/ny-family-law-ai-prompts)
 
 - **登记序号**：40（登记表中的原始序号）
 - **开发主体**：sethschraier-sketch（从业者）
@@ -3029,7 +3061,7 @@ GitHub API：；<https://api.github.com/repos/sethschraier-sketch/ny-family-law-
 
 </details>
 
-### 106. [US Citation Verification（美国判例引注核验）](https://github.com/rlfordon/us-citation-verification)
+### 107. [US Citation Verification（美国判例引注核验）](https://github.com/rlfordon/us-citation-verification)
 
 - **登记序号**：41（登记表中的原始序号）
 - **开发主体**：rlfordon（个人开发者）
@@ -3056,7 +3088,7 @@ GitHub API：；<https://api.github.com/repos/rlfordon/us-citation-verification>
 
 </details>
 
-### 107. [US Sleep Regulatory（美国睡眠医疗器械法规 Skill）](https://github.com/allbegray/us-sleep-regulatory)
+### 108. [US Sleep Regulatory（美国睡眠医疗器械法规 Skill）](https://github.com/allbegray/us-sleep-regulatory)
 
 - **登记序号**：42（登记表中的原始序号）
 - **开发主体**：allbegray（个人开发者）
@@ -3083,7 +3115,7 @@ GitHub API：；<https://api.github.com/repos/allbegray/us-sleep-regulatory>；�
 
 </details>
 
-### 108. [HIPAA Foundation（HIPAA 评估 Skill）](https://github.com/nickzren/hipaa-foundation)
+### 109. [HIPAA Foundation（HIPAA 评估 Skill）](https://github.com/nickzren/hipaa-foundation)
 
 - **登记序号**：43（登记表中的原始序号）
 - **开发主体**：nickzren（个人开发者）
@@ -3110,7 +3142,7 @@ GitHub API：；<https://api.github.com/repos/nickzren/hipaa-foundation>；项�
 
 </details>
 
-### 109. [Rote Compliance Skills（监管分析 Skill 库）](https://github.com/Rote-Compliance/rote-compliance-skills)
+### 110. [Rote Compliance Skills（监管分析 Skill 库）](https://github.com/Rote-Compliance/rote-compliance-skills)
 
 - **登记序号**：44（登记表中的原始序号）
 - **开发主体**：Rote Compliance
@@ -3137,7 +3169,7 @@ GitHub API：；<https://api.github.com/repos/Rote-Compliance/rote-compliance-sk
 
 </details>
 
-### 110. [hipaagentic（医疗软件 HIPAA/PHI 治理 Skill）](https://github.com/drwinslow/hipaagentic)
+### 111. [hipaagentic（医疗软件 HIPAA/PHI 治理 Skill）](https://github.com/drwinslow/hipaagentic)
 
 - **登记序号**：45（登记表中的原始序号）
 - **开发主体**：drwinslow（个人开发者）
@@ -3164,7 +3196,7 @@ GitHub API：；<https://api.github.com/repos/drwinslow/hipaagentic>；项目 RE
 
 </details>
 
-### 111. [PatentFig Skill（专利附图生成 Skill）](https://github.com/TopLocalAI/patentfig-skill)
+### 112. [PatentFig Skill（专利附图生成 Skill）](https://github.com/TopLocalAI/patentfig-skill)
 
 - **登记序号**：46（登记表中的原始序号）
 - **开发主体**：TopLocalAI
@@ -3191,7 +3223,7 @@ GitHub API：；<https://api.github.com/repos/TopLocalAI/patentfig-skill>；项�
 
 </details>
 
-### 112. [PatentAssist（专利律师工作流 Skill）](https://github.com/kvngnsn/patentassist)
+### 113. [PatentAssist（专利律师工作流 Skill）](https://github.com/kvngnsn/patentassist)
 
 - **登记序号**：47（登记表中的原始序号）
 - **开发主体**：kvngnsn（个人开发者）
@@ -3218,7 +3250,7 @@ GitHub API：；<https://api.github.com/repos/kvngnsn/patentassist>；项目 REA
 
 </details>
 
-### 113. [Giblegal（法律与监管 grounding Skill）](https://github.com/Flipsta/Giblegal)
+### 114. [Giblegal（法律与监管 grounding Skill）](https://github.com/Flipsta/Giblegal)
 
 - **登记序号**：48（登记表中的原始序号）
 - **开发主体**：Flipsta
@@ -3245,7 +3277,7 @@ GitHub API：；<https://api.github.com/repos/Flipsta/Giblegal>；项目 README�
 
 </details>
 
-### 114. [LexPrism（法律风险管理 Skill 框架）](https://github.com/jh-mmm/LexPrism)
+### 115. [LexPrism（法律风险管理 Skill 框架）](https://github.com/jh-mmm/LexPrism)
 
 - **登记序号**：49（登记表中的原始序号）
 - **开发主体**：jh-mmm（个人开发者）
@@ -3272,7 +3304,7 @@ GitHub API：；<https://api.github.com/repos/jh-mmm/LexPrism>；项目 README�
 
 </details>
 
-### 115. [Claude Skills Portfolio（法律尽调与起草 Skill）](https://github.com/ogbodoscar-cell/Claude-skills-portfolio)
+### 116. [Claude Skills Portfolio（法律尽调与起草 Skill）](https://github.com/ogbodoscar-cell/Claude-skills-portfolio)
 
 - **登记序号**：50（登记表中的原始序号）
 - **开发主体**：Oscar Ogbodo
@@ -3299,7 +3331,7 @@ GitHub API：；<https://api.github.com/repos/ogbodoscar-cell/Claude-skills-port
 
 </details>
 
-### 116. [Federal Court AI Skills（联邦法院表格查询与起诉指引 Skills）](https://github.com/williamhorschak-dev/federal-court-ai-skills)
+### 117. [Federal Court AI Skills（联邦法院表格查询与起诉指引 Skills）](https://github.com/williamhorschak-dev/federal-court-ai-skills)
 
 - **登记序号**：55（登记表中的原始序号）
 - **开发主体**：William Horschak（个人开发者，非执业律师）
@@ -3326,7 +3358,7 @@ GitHub API：；<https://api.github.com/repos/williamhorschak-dev/federal-court-
 
 </details>
 
-### 117. [Custody Law（美国 50 州儿童监护法 Skill + MCP 连接器）](https://github.com/coparley/custody-law)
+### 118. [Custody Law（美国 50 州儿童监护法 Skill + MCP 连接器）](https://github.com/coparley/custody-law)
 
 - **登记序号**：56（登记表中的原始序号）
 - **开发主体**：Coparley（共同抚养 App 运营方）
@@ -3353,7 +3385,7 @@ GitHub API：；<https://api.github.com/repos/coparley/custody-law>；项目 REA
 
 </details>
 
-### 118. [Immigration Firm Skills（美国移民律所运营 Skills）](https://github.com/alex12714/immigration-firm-skills)
+### 119. [Immigration Firm Skills（美国移民律所运营 Skills）](https://github.com/alex12714/immigration-firm-skills)
 
 - **登记序号**：57（登记表中的原始序号）
 - **开发主体**：Lanos Logic（移民律所系统团队）
@@ -3380,7 +3412,7 @@ GitHub API：；<https://api.github.com/repos/alex12714/immigration-firm-skills>
 
 </details>
 
-### 119. [Visa Docs Checklist（美国签证与绿卡材料清单及期限计算 Skill）](https://github.com/sumit-sakarkar/visa-docs-checklist)
+### 120. [Visa Docs Checklist（美国签证与绿卡材料清单及期限计算 Skill）](https://github.com/sumit-sakarkar/visa-docs-checklist)
 
 - **登记序号**：58（登记表中的原始序号）
 - **开发主体**：Sumit Sakarkar（个人开发者）
@@ -3407,7 +3439,7 @@ GitHub API：；<https://api.github.com/repos/sumit-sakarkar/visa-docs-checklist
 
 </details>
 
-### 120. [GLO Law Plugin（美国法律检索 MCP 连接器 + Skill）](https://github.com/trzz333/glo-law-plugin)
+### 121. [GLO Law Plugin（美国法律检索 MCP 连接器 + Skill）](https://github.com/trzz333/glo-law-plugin)
 
 - **登记序号**：59（登记表中的原始序号）
 - **开发主体**：Eden Bound LLC（GLO Law）
@@ -3434,7 +3466,7 @@ GitHub API：；<https://api.github.com/repos/trzz333/glo-law-plugin>；项目 R
 
 </details>
 
-### 121. [Posner Method（波斯纳式法律分析 Skill）](https://github.com/theharlans/posner-method)
+### 122. [Posner Method（波斯纳式法律分析 Skill）](https://github.com/theharlans/posner-method)
 
 - **登记序号**：60（登记表中的原始序号）
 - **开发主体**：Jim Harlan（个人开发者）
@@ -3461,7 +3493,7 @@ GitHub API：；<https://api.github.com/repos/theharlans/posner-method>；项目
 
 </details>
 
-### 122. [US Federal Lifecycle Skills（美国联邦劳动法员工全周期 Skills）](https://github.com/WenLc/us-federal-lifecycle-skills)
+### 123. [US Federal Lifecycle Skills（美国联邦劳动法员工全周期 Skills）](https://github.com/WenLc/us-federal-lifecycle-skills)
 
 - **登记序号**：61（登记表中的原始序号）
 - **开发主体**：WenLc（个人开发者）
@@ -3488,7 +3520,7 @@ GitHub API：；<https://api.github.com/repos/WenLc/us-federal-lifecycle-skills>
 
 </details>
 
-### 123. [HIPAA Guardian（HIPAA 安全规则就绪审计 Skill）](https://github.com/CTO-Side-com/hipaa-guardian)
+### 124. [HIPAA Guardian（HIPAA 安全规则就绪审计 Skill）](https://github.com/CTO-Side-com/hipaa-guardian)
 
 - **登记序号**：65（登记表中的原始序号）
 - **开发主体**：CTOside（CTO-Side-com，组织）
@@ -3515,7 +3547,7 @@ GitHub API：；<https://api.github.com/repos/CTO-Side-com/hipaa-guardian>；项
 
 </details>
 
-### 124. [US Legal MCP（美国官方法律与分级判例检索 MCP 服务器）](https://github.com/jurisatlas/us-legal-mcp)
+### 125. [US Legal MCP（美国官方法律与分级判例检索 MCP 服务器）](https://github.com/jurisatlas/us-legal-mcp)
 
 - **登记序号**：66（登记表中的原始序号）
 - **开发主体**：JurisAtlas（组织开发者）
@@ -3542,7 +3574,7 @@ GitHub API：；<https://api.github.com/repos/jurisatlas/us-legal-mcp>；项目 
 
 </details>
 
-### 125. [Legal Research Skills（Westlaw/Fastcase/Lexis 法律检索方法论 Skills）](https://github.com/4websec/legal-research-skills)
+### 126. [Legal Research Skills（Westlaw/Fastcase/Lexis 法律检索方法论 Skills）](https://github.com/4websec/legal-research-skills)
 
 - **登记序号**：82（登记表中的原始序号）
 - **开发主体**：4websec（个人开发者，自理诉讼人）
@@ -3569,7 +3601,7 @@ GitHub API：；<https://api.github.com/repos/4websec/legal-research-skills>；�
 
 </details>
 
-### 126. [HIPAA Agent Skill（美国 HIPAA 合规 10 项 Agent Skills）](https://github.com/EliasAli0720/HIPAA-agent-skill)
+### 127. [HIPAA Agent Skill（美国 HIPAA 合规 10 项 Agent Skills）](https://github.com/EliasAli0720/HIPAA-agent-skill)
 
 - **登记序号**：86（登记表中的原始序号）
 - **开发主体**：EliasAli0720（个人开发者）
@@ -3596,7 +3628,7 @@ GitHub API：；<https://api.github.com/repos/EliasAli0720/HIPAA-agent-skill>；
 
 </details>
 
-### 127. [Lawyer AI Skills（美国独立执业与小所律师 Claude Skills）](https://github.com/ernie-lgtm/lawyer-ai-skills)
+### 128. [Lawyer AI Skills（美国独立执业与小所律师 Claude Skills）](https://github.com/ernie-lgtm/lawyer-ai-skills)
 
 - **登记序号**：88（登记表中的原始序号）
 - **开发主体**：Ernie Svenson（个人开发者，美国法律科技作者）
@@ -3623,7 +3655,7 @@ GitHub API：；<https://api.github.com/repos/ernie-lgtm/lawyer-ai-skills>；项
 
 </details>
 
-### 128. [HIPAA Guardrails（美国 HIPAA 医疗软件编码护栏 Skill）](https://github.com/mzsenevi/hipaa-guardrails-skill)
+### 129. [HIPAA Guardrails（美国 HIPAA 医疗软件编码护栏 Skill）](https://github.com/mzsenevi/hipaa-guardrails-skill)
 
 - **登记序号**：93（登记表中的原始序号）
 - **开发主体**：mzsenevi（个人开发者）
@@ -3650,7 +3682,7 @@ GitHub API：；<https://api.github.com/repos/mzsenevi/hipaa-guardrails-skill>�
 
 </details>
 
-### 129. [App Business Review（美国移动应用上架法律与合规审查 Skill）](https://github.com/LorchZachery/app-business-review)
+### 130. [App Business Review（美国移动应用上架法律与合规审查 Skill）](https://github.com/LorchZachery/app-business-review)
 
 - **登记序号**：101（登记表中的原始序号）
 - **开发主体**：Lorch Labs LLC（LorchZachery）
@@ -3677,7 +3709,7 @@ GitHub API：；<https://api.github.com/repos/LorchZachery/app-business-review>�
 
 </details>
 
-### 130. [Business Compliance Kit（美国小企业 2026-2027 合规 8 项 Agent Skills）](https://github.com/LorchZachery/business-compliance-kit)
+### 131. [Business Compliance Kit（美国小企业 2026-2027 合规 8 项 Agent Skills）](https://github.com/LorchZachery/business-compliance-kit)
 
 - **登记序号**：102（登记表中的原始序号）
 - **开发主体**：Lorch Labs LLC（LorchZachery）
@@ -3704,7 +3736,7 @@ GitHub API：；<https://api.github.com/repos/LorchZachery/business-compliance-k
 
 </details>
 
-### 131. [App Store Age Verification（美国应用商店年龄验证法合规 Skill）](https://github.com/LorchZachery/app-store-age-verification)
+### 132. [App Store Age Verification（美国应用商店年龄验证法合规 Skill）](https://github.com/LorchZachery/app-store-age-verification)
 
 - **登记序号**：103（登记表中的原始序号）
 - **开发主体**：Lorch Labs LLC（LorchZachery）
@@ -3731,7 +3763,7 @@ GitHub API：；<https://api.github.com/repos/LorchZachery/app-store-age-verific
 
 </details>
 
-### 132. [Talk to a Human（加州 AB 1609 客服转人工权利 Skill）](https://github.com/LorchZachery/talk-to-a-human)
+### 133. [Talk to a Human（加州 AB 1609 客服转人工权利 Skill）](https://github.com/LorchZachery/talk-to-a-human)
 
 - **登记序号**：104（登记表中的原始序号）
 - **开发主体**：Lorch Labs LLC（LorchZachery）
@@ -3758,7 +3790,7 @@ GitHub API：；<https://api.github.com/repos/LorchZachery/talk-to-a-human>；�
 
 </details>
 
-### 133. [DOT Verdict MCP（美国 FMCSA/OSHA/USCG 联邦合规核验 MCP 服务器）](https://github.com/StoicEnso/dotverdict-mcp)
+### 134. [DOT Verdict MCP（美国 FMCSA/OSHA/USCG 联邦合规核验 MCP 服务器）](https://github.com/StoicEnso/dotverdict-mcp)
 
 - **登记序号**：105（登记表中的原始序号）
 - **开发主体**：Luli Labs Limited / StoicEnso
@@ -3785,7 +3817,7 @@ GitHub API：；<https://api.github.com/repos/StoicEnso/dotverdict-mcp>；项目
 
 </details>
 
-### 134. [Paubox Skills（美国 HIPAA 合规邮件 Agent Skills 与 MCP 插件）](https://github.com/Paubox/paubox-skills)
+### 135. [Paubox Skills（美国 HIPAA 合规邮件 Agent Skills 与 MCP 插件）](https://github.com/Paubox/paubox-skills)
 
 - **登记序号**：108（登记表中的原始序号）
 - **开发主体**：Paubox, Inc.
@@ -3812,7 +3844,7 @@ GitHub API：；<https://api.github.com/repos/Paubox/paubox-skills>；项目 REA
 
 </details>
 
-### 135. [Healthcare Claude Skills（美国 HIPAA 医疗代码 6 项 Claude Code Skills）](https://github.com/slashdevhq/healthcare-claude-skills)
+### 136. [Healthcare Claude Skills（美国 HIPAA 医疗代码 6 项 Claude Code Skills）](https://github.com/slashdevhq/healthcare-claude-skills)
 
 - **登记序号**：109（登记表中的原始序号）
 - **开发主体**：Slashdev（slashdevhq）
@@ -3839,7 +3871,7 @@ GitHub API：；<https://api.github.com/repos/slashdevhq/healthcare-claude-skill
 
 </details>
 
-### 136. [phi-delegate（美国 HIPAA PHI 隔离委派 Claude Code 插件）](https://github.com/brianleach/phi-delegate)
+### 137. [phi-delegate（美国 HIPAA PHI 隔离委派 Claude Code 插件）](https://github.com/brianleach/phi-delegate)
 
 - **登记序号**：110（登记表中的原始序号）
 - **开发主体**：brianleach（个人开发者）
@@ -3866,7 +3898,7 @@ GitHub API：；<https://api.github.com/repos/brianleach/phi-delegate>；项目 
 
 </details>
 
-### 137. [PII-Privacy-Guard（美国 HIPAA/PHI 与 PCI 本地脱敏 Skill + MCP 服务器）](https://github.com/narifin/PII-Privacy-Guard)
+### 138. [PII-Privacy-Guard（美国 HIPAA/PHI 与 PCI 本地脱敏 Skill + MCP 服务器）](https://github.com/narifin/PII-Privacy-Guard)
 
 - **登记序号**：111（登记表中的原始序号）
 - **开发主体**：narifin（个人开发者）
@@ -3893,7 +3925,7 @@ GitHub API：；<https://api.github.com/repos/narifin/PII-Privacy-Guard>；项�
 
 </details>
 
-### 138. [Joral Patent Skills（美国临时专利申请 7 项 Claude Code Skills）](https://github.com/Joral-LLC/joral-patent-skills)
+### 139. [Joral Patent Skills（美国临时专利申请 7 项 Claude Code Skills）](https://github.com/Joral-LLC/joral-patent-skills)
 
 - **登记序号**：113（登记表中的原始序号）
 - **开发主体**：Joral LLC（专利律所）
@@ -3920,7 +3952,7 @@ GitHub API：；<https://api.github.com/repos/Joral-LLC/joral-patent-skills>；�
 
 </details>
 
-### 139. [CourtListener MCP Bridge（美国判例 API 令牌隔离 stdio MCP 桥接器）](https://github.com/joshidell/courtlistener-mcp-bridge)
+### 140. [CourtListener MCP Bridge（美国判例 API 令牌隔离 stdio MCP 桥接器）](https://github.com/joshidell/courtlistener-mcp-bridge)
 
 - **登记序号**：115（登记表中的原始序号）
 - **开发主体**：joshidell（个人开发者）
@@ -3947,7 +3979,7 @@ GitHub API：；<https://api.github.com/repos/joshidell/courtlistener-mcp-bridge
 
 </details>
 
-### 140. [CourtListener MCP Server（美国判例与卷宗检索 MCP 服务器，L235）](https://github.com/L235/courtlistener-mcp)
+### 141. [CourtListener MCP Server（美国判例与卷宗检索 MCP 服务器，L235）](https://github.com/L235/courtlistener-mcp)
 
 - **登记序号**：116（登记表中的原始序号）
 - **开发主体**：L235（个人开发者）
@@ -3974,7 +4006,7 @@ GitHub API：；<https://api.github.com/repos/L235/courtlistener-mcp>；项目 R
 
 </details>
 
-### 141. [PatentLens Product Search（美国专利候选检索与图文比对 Agent Skill）](https://github.com/PDBen-Auto/patentlens-product-search-skill)
+### 142. [PatentLens Product Search（美国专利候选检索与图文比对 Agent Skill）](https://github.com/PDBen-Auto/patentlens-product-search-skill)
 
 - **登记序号**：117（登记表中的原始序号）
 - **开发主体**：PDBen-Auto（个人开发者）
@@ -4001,7 +4033,7 @@ GitHub API：；<https://api.github.com/repos/PDBen-Auto/patentlens-product-sear
 
 </details>
 
-### 142. [Design Patent Search and Design Around（美国外观专利预筛与设计规避 Agent Skill）](https://github.com/PDBen-Auto/design-patent-design-around-skill)
+### 143. [Design Patent Search and Design Around（美国外观专利预筛与设计规避 Agent Skill）](https://github.com/PDBen-Auto/design-patent-design-around-skill)
 
 - **登记序号**：118（登记表中的原始序号）
 - **开发主体**：PDBen-Auto（个人开发者）
@@ -4028,7 +4060,7 @@ GitHub API：；<https://api.github.com/repos/PDBen-Auto/design-patent-design-ar
 
 </details>
 
-### 143. [legalized（美国 ADA/第 508 条等无障碍法合规扫描 Skills 与 MCP）](https://github.com/mohofo7/legalized)
+### 144. [legalized（美国 ADA/第 508 条等无障碍法合规扫描 Skills 与 MCP）](https://github.com/mohofo7/legalized)
 
 - **登记序号**：121（登记表中的原始序号）
 - **开发主体**：mohofo7（个人开发者）
@@ -4055,7 +4087,7 @@ GitHub API：；<https://api.github.com/repos/mohofo7/legalized>；项目 README
 
 </details>
 
-### 144. [Global Legal Intelligence Research Skill（AI 版权诉讼与全球 AI 法证据优先研究 Skill）](https://github.com/yz4801/global-legal-intelligence-research-skill)
+### 145. [Global Legal Intelligence Research Skill（AI 版权诉讼与全球 AI 法证据优先研究 Skill）](https://github.com/yz4801/global-legal-intelligence-research-skill)
 
 - **登记序号**：122（登记表中的原始序号）
 - **开发主体**：yz4801（个人开发者）
@@ -4082,7 +4114,7 @@ GitHub API：；<https://api.github.com/repos/yz4801/global-legal-intelligence-r
 
 </details>
 
-### 145. [CourtListener CLI（美国法院数据检索 Skill）](https://github.com/miguelfg/courtlistener-cli)
+### 146. [CourtListener CLI（美国法院数据检索 Skill）](https://github.com/miguelfg/courtlistener-cli)
 
 - **登记序号**：124（登记表中的原始序号）
 - **开发主体**：miguelfg
@@ -4109,7 +4141,7 @@ GitHub API：；<https://api.github.com/repos/miguelfg/courtlistener-cli>；项�
 
 </details>
 
-### 146. [ESI Protocol Generator（电子证据开示协议）](https://github.com/veronicalopezai/esi-protocol-generator)
+### 147. [ESI Protocol Generator（电子证据开示协议）](https://github.com/veronicalopezai/esi-protocol-generator)
 
 - **登记序号**：125（登记表中的原始序号）
 - **开发主体**：Veronica L.
@@ -4136,7 +4168,7 @@ GitHub API：；<https://api.github.com/repos/veronicalopezai/esi-protocol-gener
 
 </details>
 
-### 147. [Screenata MCP（合规审计连接器）](https://github.com/Screenata/screenata-mcp)
+### 148. [Screenata MCP（合规审计连接器）](https://github.com/Screenata/screenata-mcp)
 
 - **登记序号**：126（登记表中的原始序号）
 - **开发主体**：Screenata
@@ -4163,7 +4195,7 @@ GitHub API：；<https://api.github.com/repos/Screenata/screenata-mcp>；项目 
 
 </details>
 
-### 148. [Lexicite Plugin（美国保险恶意拒赔法律检索）](https://github.com/fall-development-rob/lexicite-plugin)
+### 149. [Lexicite Plugin（美国保险恶意拒赔法律检索）](https://github.com/fall-development-rob/lexicite-plugin)
 
 - **登记序号**：127（登记表中的原始序号）
 - **开发主体**：Fall Development Rob
@@ -4190,7 +4222,7 @@ GitHub API：；<https://api.github.com/repos/fall-development-rob/lexicite-plug
 
 </details>
 
-### 149. [HTSAPI MCP（美国海关关税归类）](https://github.com/rozetyp/htsapi-mcp)
+### 150. [HTSAPI MCP（美国海关关税归类）](https://github.com/rozetyp/htsapi-mcp)
 
 - **登记序号**：128（登记表中的原始序号）
 - **开发主体**：rozetyp
@@ -4217,7 +4249,7 @@ GitHub API：；<https://api.github.com/repos/rozetyp/htsapi-mcp>；项目 READM
 
 </details>
 
-### 150. [CiteCheck Forge（美国联邦民诉规则引注核验）](https://github.com/Qidianyan/citecheck-forge)
+### 151. [CiteCheck Forge（美国联邦民诉规则引注核验）](https://github.com/Qidianyan/citecheck-forge)
 
 - **登记序号**：130（登记表中的原始序号）
 - **开发主体**：Qidianyan
@@ -4244,7 +4276,7 @@ GitHub API：；<https://api.github.com/repos/Qidianyan/citecheck-forge>；项�
 
 </details>
 
-### 151. [Privacy Compliance Assistant MCP（美国隐私合规）](https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant)
+### 152. [Privacy Compliance Assistant MCP（美国隐私合规）](https://github.com/itssaeedyari/mcp-server-privacy-compliance-assistant)
 
 - **登记序号**：131（登记表中的原始序号）
 - **开发主体**：Saeed Yari
@@ -4271,7 +4303,7 @@ GitHub API：；<https://api.github.com/repos/itssaeedyari/mcp-server-privacy-co
 
 </details>
 
-### 152. [US Statutory Calculators MCP（美国法定计算）](https://github.com/my788525/us-statutory-calculators-mcp)
+### 153. [US Statutory Calculators MCP（美国法定计算）](https://github.com/my788525/us-statutory-calculators-mcp)
 
 - **登记序号**：132（登记表中的原始序号）
 - **开发主体**：Matrix LegalTech Consortium & FiscTalk
@@ -4298,7 +4330,7 @@ GitHub API：；<https://api.github.com/repos/my788525/us-statutory-calculators-
 
 </details>
 
-### 153. [Real Estate Agent Skills（美国房地产公平住房审查）](https://github.com/mortgagechampkc/real-estate-agent-skills)
+### 154. [Real Estate Agent Skills（美国房地产公平住房审查）](https://github.com/mortgagechampkc/real-estate-agent-skills)
 
 - **登记序号**：133（登记表中的原始序号）
 - **开发主体**：Steve Clune / Mortgage Champ KC
@@ -4325,7 +4357,7 @@ GitHub API：；<https://api.github.com/repos/mortgagechampkc/real-estate-agent-
 
 </details>
 
-### 154. [Captive Index MCP（美国州自保保险法检索与答案核验）](https://github.com/MattBurkhart/captive-index-mcp)
+### 155. [Captive Index MCP（美国州自保保险法检索与答案核验）](https://github.com/MattBurkhart/captive-index-mcp)
 
 - **登记序号**：135（登记表中的原始序号）
 - **开发主体**：Matt Burkhart
@@ -4352,7 +4384,7 @@ GitHub API：；<https://api.github.com/repos/MattBurkhart/captive-index-mcp>；
 
 </details>
 
-### 155. [US Crypto Law MCP（美国加密资产立法与监管检索）](https://github.com/marginsystems/us-crypto-law-mcp)
+### 156. [US Crypto Law MCP（美国加密资产立法与监管检索）](https://github.com/marginsystems/us-crypto-law-mcp)
 
 - **登记序号**：136（登记表中的原始序号）
 - **开发主体**：Bitcoin News US（marginsystems）
@@ -4379,7 +4411,7 @@ GitHub API：；<https://api.github.com/repos/marginsystems/us-crypto-law-mcp>�
 
 </details>
 
-### 156. [Federal Register & Regulatory Alerts Feed（美国联邦公报 MCP）](https://github.com/adminkdsystems-oss/federal-register-mcp)
+### 157. [Federal Register & Regulatory Alerts Feed（美国联邦公报 MCP）](https://github.com/adminkdsystems-oss/federal-register-mcp)
 
 - **登记序号**：137（登记表中的原始序号）
 - **开发主体**：adminkdsystems-oss（KD Systems）
@@ -4406,7 +4438,7 @@ GitHub API：；<https://api.github.com/repos/adminkdsystems-oss/federal-registe
 
 </details>
 
-### 157. [Coverage Appeal Agent（美国 Medicare 覆盖上诉期限代理）](https://github.com/hollandkevint/coverage-appeal-agent)
+### 158. [Coverage Appeal Agent（美国 Medicare 覆盖上诉期限代理）](https://github.com/hollandkevint/coverage-appeal-agent)
 
 - **登记序号**：138（登记表中的原始序号）
 - **开发主体**：Kevin T. Holland（hollandkevint）
@@ -4433,7 +4465,7 @@ GitHub API：；<https://api.github.com/repos/hollandkevint/coverage-appeal-agen
 
 </details>
 
-### 158. [U.S. Bookkeeping Compliance Skill（美国中小企业记账合规 Skill）](https://github.com/aijohnram/us-bookkeeping-compliance-skill)
+### 159. [U.S. Bookkeeping Compliance Skill（美国中小企业记账合规 Skill）](https://github.com/aijohnram/us-bookkeeping-compliance-skill)
 
 - **登记序号**：139（登记表中的原始序号）
 - **开发主体**：aijohnram
@@ -4460,7 +4492,7 @@ GitHub API：；<https://api.github.com/repos/aijohnram/us-bookkeeping-complianc
 
 </details>
 
-### 159. [GodParticle Compliance Agent Skills（美国税务与薪酬合规工具）](https://github.com/GodParticle72774/compliance-agent-skills)
+### 160. [GodParticle Compliance Agent Skills（美国税务与薪酬合规工具）](https://github.com/GodParticle72774/compliance-agent-skills)
 
 - **登记序号**：141（登记表中的原始序号）
 - **开发主体**：GodParticle
@@ -4487,7 +4519,7 @@ GitHub API：；<https://api.github.com/repos/GodParticle72774/compliance-agent-
 
 </details>
 
-### 160. [Accounting Skills（马萨诸塞州 LLC 与美国联邦税务合规）](https://github.com/frdminc/accounting-skills)
+### 161. [Accounting Skills（马萨诸塞州 LLC 与美国联邦税务合规）](https://github.com/frdminc/accounting-skills)
 
 - **登记序号**：142（登记表中的原始序号）
 - **开发主体**：frdminc
@@ -4514,7 +4546,7 @@ GitHub API：；<https://api.github.com/repos/frdminc/accounting-skills>；项�
 
 </details>
 
-### 161. [Roshi's One Legal MCP（美国法院电子立案与送达 MCP 服务器）](https://github.com/RIAEvangelist/roshi-one-legal-mcp)
+### 162. [Roshi's One Legal MCP（美国法院电子立案与送达 MCP 服务器）](https://github.com/RIAEvangelist/roshi-one-legal-mcp)
 
 - **登记序号**：146（登记表中的原始序号）
 - **开发主体**：RIAEvangelist（Roshi）
@@ -4541,7 +4573,7 @@ GitHub API：；<https://api.github.com/repos/RIAEvangelist/roshi-one-legal-mcp>
 
 </details>
 
-### 162. [CourtListener Monitor（美国联邦法院新案监控与后续进展跟踪）](https://github.com/kyunglimlydiakim-oss/courtlistener-monitor)
+### 163. [CourtListener Monitor（美国联邦法院新案监控与后续进展跟踪）](https://github.com/kyunglimlydiakim-oss/courtlistener-monitor)
 
 - **登记序号**：149（登记表中的原始序号）
 - **开发主体**：kyunglimlydiakim-oss
@@ -4568,7 +4600,7 @@ GitHub API：；<https://api.github.com/repos/kyunglimlydiakim-oss/courtlistener
 
 </details>
 
-### 163. [Clinical Trials Workbench Skill（临床试验 HIPAA Safe Harbor 合规分析工作台）](https://github.com/terravic/clinical-trials-workbench-skill)
+### 164. [Clinical Trials Workbench Skill（临床试验 HIPAA Safe Harbor 合规分析工作台）](https://github.com/terravic/clinical-trials-workbench-skill)
 
 - **登记序号**：150（登记表中的原始序号）
 - **开发主体**：terravic
@@ -4595,7 +4627,7 @@ GitHub API：；<https://api.github.com/repos/terravic/clinical-trials-workbench
 
 </details>
 
-### 164. [IPRwise Claude Plugin（美国 USPTO 商标专利检索与全球 IP 规则 Agent Skills）](https://github.com/asimokat/iprwise-claude-eklenti)
+### 165. [IPRwise Claude Plugin（美国 USPTO 商标专利检索与全球 IP 规则 Agent Skills）](https://github.com/asimokat/iprwise-claude-eklenti)
 
 - **登记序号**：151（登记表中的原始序号）
 - **开发主体**：asimokat / IPRwise
@@ -4622,7 +4654,7 @@ GitHub API：；<https://api.github.com/repos/asimokat/iprwise-claude-eklenti>�
 
 </details>
 
-### 165. [Startup Legal Templates（美国创业公司设立法律模板与只读 MCP）](https://github.com/Colorado-Startups/startup-legal-templates)
+### 166. [Startup Legal Templates（美国创业公司设立法律模板与只读 MCP）](https://github.com/Colorado-Startups/startup-legal-templates)
 
 - **登记序号**：155（登记表中的原始序号）
 - **开发主体**：Colorado-Startups
@@ -4649,7 +4681,7 @@ GitHub API：；<https://api.github.com/repos/Colorado-Startups/startup-legal-te
 
 </details>
 
-### 166. [Ship Legal（依据代码事实生成隐私政策与服务条款 Agent Skill）](https://github.com/AmaanShikalgar/ship-legal)
+### 167. [Ship Legal（依据代码事实生成隐私政策与服务条款 Agent Skill）](https://github.com/AmaanShikalgar/ship-legal)
 
 - **登记序号**：156（登记表中的原始序号）
 - **开发主体**：AmaanShikalgar
@@ -4676,7 +4708,7 @@ GitHub API：；<https://api.github.com/repos/AmaanShikalgar/ship-legal>；项�
 
 </details>
 
-### 167. [MCP for Law agent skills（美国联邦与州法检索及引注核验 Skills/MCP 插件）](https://github.com/getbeton/mcpforlaw-skills)
+### 168. [MCP for Law agent skills（美国联邦与州法检索及引注核验 Skills/MCP 插件）](https://github.com/getbeton/mcpforlaw-skills)
 
 - **登记序号**：157（登记表中的原始序号）
 - **开发主体**：Beton（PGS Scheben, Inc.）
@@ -4703,7 +4735,7 @@ GitHub API：；<https://api.github.com/repos/getbeton/mcpforlaw-skills>；项�
 
 </details>
 
-### 168. [PatentRef Skills（美国专利授权与权利要求数据 Agent Skill）](https://github.com/patentref/patentref-skills)
+### 169. [PatentRef Skills（美国专利授权与权利要求数据 Agent Skill）](https://github.com/patentref/patentref-skills)
 
 - **登记序号**：161（登记表中的原始序号）
 - **开发主体**：PatentRef
@@ -4730,7 +4762,7 @@ GitHub API：；<https://api.github.com/repos/patentref/patentref-skills>；项�
 
 </details>
 
-### 169. [Clinic Agent Platform（美国 HIPAA 诊所共享 Skills 与 PHI 防护插件示例）](https://github.com/berdyshevol/upwork-demo-w1246-m-clinic-agents)
+### 170. [Clinic Agent Platform（美国 HIPAA 诊所共享 Skills 与 PHI 防护插件示例）](https://github.com/berdyshevol/upwork-demo-w1246-m-clinic-agents)
 
 - **登记序号**：162（登记表中的原始序号）
 - **开发主体**：Oleg Berdyshev
@@ -4757,7 +4789,7 @@ GitHub API：；<https://api.github.com/repos/berdyshevol/upwork-demo-w1246-m-cl
 
 </details>
 
-### 170. [Tabular Review（多合同逐条对照表格化审查 Agent Skill）](https://github.com/kevanwee/tabular-review)
+### 171. [Tabular Review（多合同逐条对照表格化审查 Agent Skill）](https://github.com/kevanwee/tabular-review)
 
 - **登记序号**：165（登记表中的原始序号）
 - **开发主体**：kevanwee
@@ -4784,7 +4816,7 @@ GitHub API：；<https://api.github.com/repos/kevanwee/tabular-review>；项目 
 
 </details>
 
-### 171. [Patent Fact Check Skills（美国与中国专利号核验及权利要求拆解 Skills）](https://github.com/yczhujian/patent-fact-check-skills)
+### 172. [Patent Fact Check Skills（美国与中国专利号核验及权利要求拆解 Skills）](https://github.com/yczhujian/patent-fact-check-skills)
 
 - **登记序号**：166（登记表中的原始序号）
 - **开发主体**：Invention Village Ltd（thesmartpatent.com）
@@ -4811,7 +4843,7 @@ GitHub API：；<https://api.github.com/repos/yczhujian/patent-fact-check-skills
 
 </details>
 
-### 172. [Pay Transparency MCP Server（美国州与城市招聘薪酬透明合规 MCP 服务器）](https://github.com/steadfeed-dev/steadfeed-pay-transparency-mcp)
+### 173. [Pay Transparency MCP Server（美国州与城市招聘薪酬透明合规 MCP 服务器）](https://github.com/steadfeed-dev/steadfeed-pay-transparency-mcp)
 
 - **登记序号**：167（登记表中的原始序号）
 - **开发主体**：steadfeed-dev（Steadfeed）
@@ -4838,7 +4870,7 @@ GitHub API：；<https://api.github.com/repos/steadfeed-dev/steadfeed-pay-transp
 
 </details>
 
-### 173. [Neatly MCP Server（美国与澳大利亚租赁损坏及押金扣款核查 MCP）](https://github.com/AwakeWeb3/neatly-mcp)
+### 174. [Neatly MCP Server（美国与澳大利亚租赁损坏及押金扣款核查 MCP）](https://github.com/AwakeWeb3/neatly-mcp)
 
 - **登记序号**：168（登记表中的原始序号）
 - **开发主体**：AwakeWeb3 / neatly
@@ -4865,7 +4897,7 @@ GitHub API：；<https://api.github.com/repos/AwakeWeb3/neatly-mcp>；项目 REA
 
 </details>
 
-### 174. [Gu Legal AI Legal Skills（纽约律所商业租约与 H-1B 自查 Skills）](https://github.com/gulegal/ai-legal-skills)
+### 175. [Gu Legal AI Legal Skills（纽约律所商业租约与 H-1B 自查 Skills）](https://github.com/gulegal/ai-legal-skills)
 
 - **登记序号**：170（登记表中的原始序号）
 - **开发主体**：Gu Legal PLLC（纽约律所，Shuoqiu (Will) Gu）
@@ -4892,7 +4924,7 @@ GitHub API：；<https://api.github.com/repos/gulegal/ai-legal-skills>；项目 
 
 </details>
 
-### 175. [FDAMatrix MedShred（美国 FDA 医疗器械 510(k) 与 QMSR 合规 MCP/Agent Skill）](https://github.com/Brandon-Born/medshred-mcp)
+### 176. [FDAMatrix MedShred（美国 FDA 医疗器械 510(k) 与 QMSR 合规 MCP/Agent Skill）](https://github.com/Brandon-Born/medshred-mcp)
 
 - **登记序号**：172（登记表中的原始序号）
 - **开发主体**：FDAMatrix / Brandon Born
@@ -4919,7 +4951,7 @@ GitHub API：；<https://api.github.com/repos/Brandon-Born/medshred-mcp>；项�
 
 </details>
 
-### 176. [NextLaw607（纽约州刑法检索与文书起草 Agent 终端）](https://github.com/coden607/nextlaw607)
+### 177. [NextLaw607（纽约州刑法检索与文书起草 Agent 终端）](https://github.com/coden607/nextlaw607)
 
 - **登记序号**：174（登记表中的原始序号）
 - **开发主体**：coden607 / ContinuityOS
@@ -4946,7 +4978,7 @@ GitHub API：；<https://api.github.com/repos/coden607/nextlaw607>；项目 READ
 
 </details>
 
-### 177. [B2B & Compliance Intelligence MCP Suite（SEC EDGAR 与 OFAC 制裁筛查 MCP 套件）](https://github.com/aiyoto-myth/b2b-compliance-mcp-suite)
+### 178. [B2B & Compliance Intelligence MCP Suite（SEC EDGAR 与 OFAC 制裁筛查 MCP 套件）](https://github.com/aiyoto-myth/b2b-compliance-mcp-suite)
 
 - **登记序号**：175（登记表中的原始序号）
 - **开发主体**：aiyoto-myth / aiyoto-mythos
@@ -4970,6 +5002,114 @@ GitHub API：；<https://api.github.com/repos/coden607/nextlaw607>；项目 READ
 <summary>信息来源</summary>
 
 GitHub API：；<https://api.github.com/repos/aiyoto-myth/b2b-compliance-mcp-suite>；项目 README：；<https://github.com/aiyoto-myth/b2b-compliance-mcp-suite>
+
+</details>
+
+### 179. [PreventX HSE Law Library（美国职业安全健康法条库 MCP/Agent Skill）](https://github.com/preventx-hse/hse-law)
+
+- **登记序号**：179（登记表中的原始序号）
+- **开发主体**：PreventX
+- **产品 / 平台**：只读 MCP Server + REST API + Agent Skill + Claude Code 插件
+- **领域 / 法域**：合规 / 美国联邦及州法
+- **能力规模**：8个只读工具、3个 MCP 端点；全库371,186条 provisions、7,279部法律与官方指南、102个法域、34种语言；美国联邦212部法律/12,000条，另覆盖14个州
+- **核心功能**：按条逐字提供各国官方发布的工作场所健康、安全与环境法律文本，附引用、版本、许可与官方来源链接；支持按问题检索条款、获取单条或段落全文、跨法域要求比较、法定暴露限值抽取、主题并列比较、覆盖范围与变更查询。
+- **适用场景**：需检索与比对美国职业安全健康（OSHA/HSE）法条的企业 EHS 合规人员、雇主与 AI 代理
+- **知识 / 数据来源**：各国官方发布机构原文（美国 eCFR 如 29 CFR 1926.501、各州官方来源），每条保留 citation、version、licence、official_url、retrieved_at 与 text_sha256
+- **外部依赖**：远程 Streamable HTTP MCP（https://prevent-x.org/mcp）或 REST/OpenAPI，免费只读无需账号或密钥；按 IP 限流300次/分、10,000次/日，Web 客户端共享服务器 IP 限额
+- **底层模型**：—
+- **输入 → 输出**：文本 → 检索结果
+- **接入方式**：API
+- **许可证**：MIT
+- **Star / 最近更新**：0 / 2026-12-28
+- **项目入口**：<https://github.com/preventx-hse/hse-law>
+
+> **风险提示**：未实际试用；虽覆盖102个法域，但美国仅含联邦及14个州，未列州与实行自有 OSHA 计划州须先以 list_coverage 核验；不收录受版权保护标准文本（ISO/ANSI/NFPA/ACGIH 等）、判例法与未列指南，不翻译文本，有限流；compare_requirements 数值由软件读取且未经人工审核；法律文本非专业建议，不针对具体工作场所作法律判断；MIT 仅覆盖仓库代码，法律文本保留各来源许可。
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/preventx-hse/hse-law>；项目 README：；<https://github.com/preventx-hse/hse-law>
+
+</details>
+
+### 180. [comply.wiki for AI agents（合规清单只读 MCP 与 Agent Skill 插件）](https://github.com/loruorg/comply-wiki-agent-plugin)
+
+- **登记序号**：180（登记表中的原始序号）
+- **开发主体**：comply.wiki（loruorg）
+- **产品 / 平台**：Claude Code / Codex / Cursor / Gemini CLI 插件 + 远程只读 MCP Server + compliance-check Skill
+- **领域 / 法域**：合规 / 美国联邦及州法
+- **能力规模**：6个只读 MCP 工具（find_frameworks / list_frameworks / get_framework / get_checklist / search_items / shared_controls / upcoming_dates）与1个 compliance-check Skill；覆盖 SOC 2、ISO 27001/27701、HITRUST、FedRAMP、GDPR、CCPA、HIPAA、PCI DSS、EU AI Act、DORA、NIST CSF 2.0
+- **核心功能**：由 agent 读取 comply.wiki 合规清单并对代码库收集证据、报告缺口；提供框架适用性识别、框架详情与一手来源、清单与事件处置步骤、跨框架条款检索、共享控制对照与即将到来的合规日期查询。
+- **适用场景**：需按 SOC 2、HIPAA、CCPA、FedRAMP 等清单核查代码库的企业研发、合规与审计团队
+- **知识 / 数据来源**：comply.wiki 合规清单与一手监管来源；插件本身不运行本地代码
+- **外部依赖**：远程只读 MCP https://comply.wiki/mcp，免费无需密钥；需在各客户端（Claude Code/Codex/Gemini CLI/ChatGPT/Cursor 等）按配置添加 MCP 端点或安装插件
+- **底层模型**：—
+- **输入 → 输出**：文本 → 审查意见
+- **接入方式**：API
+- **许可证**：MIT
+- **Star / 最近更新**：0 / 2026-12-30
+- **项目入口**：<https://github.com/loruorg/comply-wiki-agent-plugin>
+
+> **风险提示**：未实际试用；远程 MCP 会接收工具调用参数（如框架名与检索词），须注意敏感信息边界；免费无需凭证，但各客户端须正确配置 MCP 地址并核验第三方清单来源；清单文本按 comply.wiki terms 授权而非仓库 MIT；覆盖美国联邦（HIPAA/FedRAMP）与加州（CCPA）及欧盟等多法域框架，本表按其中美国法场景登记；仅为参考资料，不替代审计师判断或构成法律意见。
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/loruorg/comply-wiki-agent-plugin>；项目 README：；<https://github.com/loruorg/comply-wiki-agent-plugin>
+
+</details>
+
+### 181. [Neuramance Claude Code Plugins（美国联邦登记核验 MCP 与 Skill 插件市场）](https://github.com/NeuramanceHQ/neuramance-claude-plugins)
+
+- **登记序号**：181（登记表中的原始序号）
+- **开发主体**：Neuramance, LLC
+- **产品 / 平台**：Claude Code 插件市场 + 远程 Streamable HTTP MCP Server + Agent Skills
+- **领域 / 法域**：合规 / 美国联邦法
+- **能力规模**：2个插件；neuramance-verify 含7个 MCP 工具与1个 Skill，neuramance-trading 含17个 MCP 工具与1个 Skill；全部为只读公开数据核验
+- **核心功能**：neuramance-verify 插件提供7个只读 MCP 工具与 compliance-verification Skill：OFAC SDN 与 BIS 综合筛查名单、HHS OIG LEIE 与 NPI、SEC Inline-XBRL、openFDA NDC/510(k)、Federal Register CFR 核验，以及 DOJ ADA Title II / PDF/UA 无障碍结构核验。
+- **适用场景**：需核验 OFAC 制裁名单、医疗提供者、SEC 披露、FDA 产品与 ADA 无障碍要求的企业合规人员、尽调团队与 AI 代理
+- **知识 / 数据来源**：OFAC SDN、BIS Consolidated Screening List、HHS OIG LEIE/NPI、SEC Inline-XBRL、openFDA、Federal Register CFR、DOJ ADA Title II 等美国联邦官方登记与公开数据
+- **外部依赖**：经 https://verify.neuramance.com/mcp 与 https://accesstag.neuramance.com/mcp 远程 Streamable HTTP 调用；免费层无需密钥，全部9个 API 需 $19 All-Access 或各订阅计划凭证
+- **底层模型**：—
+- **输入 → 输出**：文本 → 结构化字段
+- **接入方式**：API
+- **许可证**：MIT
+- **Star / 最近更新**：0 / 2026-12-29
+- **项目入口**：<https://github.com/NeuramanceHQ/neuramance-claude-plugins>
+
+> **风险提示**：未实际试用；免费层无需密钥，但完整功能需购买访问通行证或订阅并妥善配置与保管凭证、控制调用成本；查询实体信息发往第三方托管服务，须注意保密边界；市场行情插件与合规核验插件同仓，本表仅按 neuramance-verify 联邦合规核验场景登记；仅作信息研究辅助，不构成法律、合规、税务或投资建议，ADA PDF/UA 核验不等同于完整无障碍合规认证。
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/NeuramanceHQ/neuramance-claude-plugins>；项目 README：；<https://github.com/NeuramanceHQ/neuramance-claude-plugins>
+
+</details>
+
+### 182. [Market Position Lookup（美国合同条款市场存量实证 Claude Skill）](https://github.com/wnallen/market-position-lookup)
+
+- **登记序号**：182（登记表中的原始序号）
+- **开发主体**：Warren Allen
+- **产品 / 平台**：Claude Skill + 离线 Python CLI + 本地 HTML workbench
+- **领域 / 法域**：民商事 / 美国联邦及州法
+- **能力规模**：419个市场立场、28个语料库（2026-12-27 构建），含 ContractNLI、CUAD、LEDGAR、SEC EDGAR EX-10/EX-2/EX1A-6、GSA schedule、MAUD、Open Terms Archive 等；样本少于30份返回 INSUFFICIENT
+- **核心功能**：基于可复现的合同语料索引回答条款流行度与数值问题，输出 Wilson 95% 置信区间、分层视角、逐字示例条款与硬性样本不足门禁；支持按条款、数值或供应商查询、单份合同偏离市场条款核查、谈判简报与缺口查询。
+- **适用场景**：从事美国商事合同、并购与 NDA 谈判的律师、法务与交易团队，需以可溯源数据回答“市场惯例”问题
+- **知识 / 数据来源**：bundled 离线索引；SEC EDGAR 申报附件、GSA 联邦供应商协议、CUAD/ContractNLI/LEDGAR/MAUD 等公开合同语料及 Common Paper、Bonterms、ACORD 标准文本（第三方内容保留各自权利）
+- **外部依赖**：Python 3（CI 用 3.12）与 PyYAML；索引离线可运行，采集/重建脚本需联网并设置 EDGAR_USER_AGENT；将整个文件夹放入 Claude skills 目录（如 .claude/skills/）
+- **底层模型**：—
+- **输入 → 输出**：混合 → 审查意见
+- **接入方式**：其他
+- **许可证**：—
+- **Star / 最近更新**：0 / 2026-12-31
+- **项目入口**：<https://github.com/wnallen/market-position-lookup>
+
+> **风险提示**：未实际试用；GitHub API 许可证为 NOASSERTION，W列留空，README 自述原作为 AGPL-3.0-only 且第三方语料不随之授权，使用前须核实许可与再分发边界；索引为静态快照且含英国 G-Cloud 语料，本表按其中美国商事与并购合同实务场景登记；采集脚本需配置 EDGAR_USER_AGENT；统计流行度不等于法律标准、合理性或可执行性，样本不足会拒绝给数，须由合资格律师复核，不构成法律意见。
+
+<details>
+<summary>信息来源</summary>
+
+GitHub API：；<https://api.github.com/repos/wnallen/market-position-lookup>；项目 README：；<https://github.com/wnallen/market-position-lookup>
 
 </details>
 
